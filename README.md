@@ -184,6 +184,9 @@ portifolio-pages/
 │   ├── hero.jpeg            # Portrait
 │   ├── og-cover.png         # Open Graph cover (1200 × 630)
 │   └── projects/            # Project images
+├── favicon.svg              # WP monogram favicon (SVG)
+├── favicon.ico              # WP monogram favicon (16 × 16 and 32 × 32)
+├── apple-touch-icon.png     # Home-screen icon (180 × 180)
 ├── index.html               # Generated English page
 ├── index_pt.html            # Generated Portuguese page
 ├── index-og.html            # Open Graph landing page
