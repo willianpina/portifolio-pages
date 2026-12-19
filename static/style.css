@@ -482,6 +482,10 @@ button:focus-visible {
   gap: 1rem;
 }
 
+.dossier-fields > div {
+  min-width: 0;
+}
+
 .dossier-fields h4 {
   margin: 0 0 0.35rem;
   font-size: 0.78rem;
@@ -490,6 +494,62 @@ button:focus-visible {
   color: var(--ink);
   font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-weight: 500;
+}
+
+.evidence-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.evidence-link:hover,
+.evidence-link:focus-visible {
+  border-color: var(--accent);
+  background: var(--surface-2);
+}
+
+.evidence-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.evidence-source,
+.evidence-cta {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.evidence-source {
+  color: var(--ink-2);
+}
+
+.evidence-external {
+  color: var(--accent);
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.evidence-repo {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.evidence-cta {
+  color: var(--accent);
 }
 
 .projects-filters {
@@ -564,8 +624,7 @@ button:focus-visible {
   margin-top: 0.65rem;
 }
 
-.catalog-links a,
-.dossier-fields a {
+.catalog-links a {
   font-size: 0.86rem;
 }
 
