@@ -23,7 +23,28 @@
   <!-- GRID -->
   <div class="projects-grid">
 
-    <!-- PROJECT 1 — COVID-19 IMPACT ANALYSIS USING R -->
+    <!-- PROJECT 1 — Geospatial Analysis of Housing Data -->
+    <div class="project-card" data-category="ml geospatial analysis">
+      <img src="images/projects/Geospatial_Analysis_of_Housing_Data.png" alt="Geospatial Analysis of Housing Data">
+    
+      <div class="project-overlay">
+        <h3>Geospatial Analysis of Housing Data — Brasília (DF)</h3>
+    
+        <p class="project-description">
+          Geospatial analysis of real estate prices in Brasília using property features, location, and points of interest.
+        </p>
+    
+        <p class="project-tags">
+          Geospatial AI · Real Estate Analytics · OpenStreetMap
+        </p>
+    
+        <div class="project-links">
+          <a href="https://github.com/willianpina/Geospatial_Analysis_of_Housing_data" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 — COVID-19 IMPACT ANALYSIS USING R -->
     <div class="project-card" data-category="msc analysis">
       <img src="images/projects/Analysis_of_the_Impacts_of_COVID_19.jpeg" alt="COVID-19 Impact Analysis">
 
@@ -315,27 +336,6 @@
       </div>
     </div>
 
-    <!-- PROJECT 14 — Geospatial Analysis of Housing Data -->
-    <div class="project-card" data-category="ml geospatial analysis">
-      <img src="images/projects/Geospatial_Analysis_of_Housing_Data.png" alt="Geospatial Analysis of Housing Data">
-    
-      <div class="project-overlay">
-        <h3>Geospatial Analysis of Housing Data — Brasília (DF)</h3>
-    
-        <p class="project-description">
-          Geospatial analysis of real estate prices in Brasília using property features, location, and points of interest.
-        </p>
-    
-        <p class="project-tags">
-          Geospatial AI · Real Estate Analytics · OpenStreetMap
-        </p>
-    
-        <div class="project-links">
-          <a href="https://github.com/willianpina/Geospatial_Analysis_of_Housing_data" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
     <!-- PROJECT 15 — Sararé Mining Structure Detection -->
     <div class="project-card" data-category="cv ml geospatial">
       <img src="images/projects/Sarare_Mining_Structure_Detection.jpg" alt="Sararé Mining Structure Detection">
@@ -444,6 +444,27 @@
     
         <div class="project-links">
           <a href="https://github.com/willianpina/SpaceX-Launch-Landing-Prediction-Analysis" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT 20 — SkyTrax Analytics -->
+    <div class="project-card" data-category="analysis ml nlp">
+      <img src="images/projects/skytrax_project.jpg" alt="SkyTrax Analytics">
+
+      <div class="project-overlay">
+        <h3>SkyTrax Analytics</h3>
+
+        <p class="project-description">
+          Aviation analytics project integrating passenger reviews and airline data into dashboards and machine learning insights.
+        </p>
+
+        <p class="project-tags">
+          Data Analytics · NLP · Machine Learning
+        </p>
+
+        <div class="project-links">
+          <a href="https://github.com/willianpina/SkyTrax_Project" target="_blank">GitHub</a>
         </div>
       </div>
     </div>
