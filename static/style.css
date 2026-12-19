@@ -5,6 +5,8 @@
 
 :root,
 html[data-theme="light"] {
+  --page-max: 1200px;
+  --page-gutter: clamp(1.25rem, 3vw, 2rem);
   --bg: #F6F7F8;
   --surface: #FFFFFF;
   --surface-2: #ECEFF2;
@@ -54,6 +56,23 @@ body {
   font-size: 16px;
   line-height: 1.55;
   min-width: 0;
+  text-align: left;
+}
+
+p,
+li,
+.section-lead,
+.kpi-label,
+.availability {
+  text-align: left;
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+.hero-thesis {
+  text-wrap: balance;
 }
 
 img {
@@ -113,9 +132,9 @@ button:focus-visible {
 }
 
 .header-inner {
-  max-width: 1180px;
+  max-width: var(--page-max);
   margin: 0 auto;
-  padding: 0.85rem 1.25rem;
+  padding: 0.85rem var(--page-gutter);
   display: grid;
   grid-template-columns: auto 1fr auto;
   gap: 1rem;
@@ -200,12 +219,12 @@ button:focus-visible {
 /* ================= HERO ================= */
 
 .hero {
-  max-width: 1180px;
+  max-width: var(--page-max);
   margin: 0 auto;
-  padding: 3.5rem 1.25rem 2.5rem;
+  padding: 3.5rem var(--page-gutter) 2.5rem;
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(220px, 1fr);
-  gap: 2.5rem;
+  grid-template-columns: minmax(0, 1.55fr) minmax(240px, 0.85fr);
+  gap: 2.75rem;
   align-items: center;
 }
 
@@ -230,9 +249,10 @@ button:focus-visible {
 
 .hero-thesis {
   margin: 1.15rem 0 0;
-  max-width: 38rem;
+  max-width: none;
   color: var(--ink-2);
   font-size: 1.12rem;
+  line-height: 1.45;
 }
 
 .hero-ctas {
@@ -285,9 +305,9 @@ button:focus-visible {
 /* ================= KPI STRIP ================= */
 
 .kpi-strip {
-  max-width: 1180px;
+  max-width: var(--page-max);
   margin: 0 auto 1rem;
-  padding: 0 1.25rem;
+  padding: 0 var(--page-gutter);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   border-top: 1px solid var(--border);
@@ -324,9 +344,9 @@ button:focus-visible {
 /* ================= SECTIONS ================= */
 
 .section {
-  max-width: 1180px;
+  max-width: var(--page-max);
   margin: 0 auto;
-  padding: 3.25rem 1.25rem 1rem;
+  padding: 3.25rem var(--page-gutter) 1rem;
 }
 
 .section-index {
@@ -344,7 +364,8 @@ button:focus-visible {
 }
 
 .section-lead {
-  max-width: 46rem;
+  max-width: none;
+  width: 100%;
   color: var(--ink-2);
   margin: 0 0 1.75rem;
 }
@@ -393,6 +414,7 @@ button:focus-visible {
 .catalog-card p {
   margin: 0;
   color: var(--ink-2);
+  max-width: none;
 }
 
 .hairline-card p + p,
@@ -651,9 +673,9 @@ button:focus-visible {
 }
 
 .footer-inner {
-  max-width: 1180px;
+  max-width: var(--page-max);
   margin: 0 auto;
-  padding: 1.6rem 1.25rem 2rem;
+  padding: 1.6rem var(--page-gutter) 2rem;
   display: grid;
   gap: 1rem;
 }
