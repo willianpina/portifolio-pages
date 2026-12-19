@@ -1,1 +1,1 @@
-© {{ year }} · Developed by **Willian Pina**
+<p>© {{ year }} · {{ footer_rights }}</p>

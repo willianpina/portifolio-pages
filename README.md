@@ -2,23 +2,23 @@
 
 # Willian Pina · Data & AI Leadership Portfolio
 
-**Bilingual (English / Portuguese) personal portfolio site published on GitHub Pages.**
+**Bilingual (English / Portuguese) executive portfolio published on GitHub Pages.**
 
-Static site generated from Markdown content with Python (Jinja2 + Markdown), presenting
-professional profile, academic and professional journey, certifications and a filterable
-catalog of data science, machine learning, NLP, computer vision and geospatial AI projects.
+Static site generated from Markdown and HTML content with Python (Jinja2 + Markdown).
+The public pages present leadership, audited public systems, technical fluency and trajectory
+for Data & AI leadership in complex operational environments.
 
 [![Site: GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-0D9488?style=flat-square)](https://willianpina.github.io/portifolio-pages/)
 [![Languages: EN · PT-BR](https://img.shields.io/badge/languages-EN%20%C2%B7%20PT--BR-1E293B?style=flat-square)](#2-bilingual-content-model)
 [![Generator: Python · Jinja2 · Markdown](https://img.shields.io/badge/generator-Python%20%C2%B7%20Jinja2%20%C2%B7%20Markdown-0F172A?style=flat-square)](build.py)
-[![Frontend: HTML · CSS](https://img.shields.io/badge/frontend-HTML%20%C2%B7%20CSS-334155?style=flat-square)](static/style.css)
+[![Frontend: HTML · CSS · JS](https://img.shields.io/badge/frontend-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-334155?style=flat-square)](static/style.css)
 [![Output: static HTML](https://img.shields.io/badge/output-static%20HTML-1E293B?style=flat-square)](#5-build-and-publication)
 
 ### Published site
 
 [**English version**](https://willianpina.github.io/portifolio-pages/) ·
 [**Versão em português**](https://willianpina.github.io/portifolio-pages/index_pt.html) ·
-[**LinkedIn**](https://www.linkedin.com/in/willianbotelho) ·
+[**LinkedIn**](https://www.linkedin.com/in/willianbotelho/) ·
 [**GitHub**](https://github.com/willianpina)
 
 </div>
@@ -33,27 +33,34 @@ catalog of data science, machine learning, NLP, computer vision and geospatial A
 4. [Project catalog](#4-project-catalog)
 5. [Build and publication](#5-build-and-publication)
 6. [Repository structure](#6-repository-structure)
-7. [Known implementation notes](#7-known-implementation-notes)
+7. [Design and accessibility notes](#7-design-and-accessibility-notes)
 
 ---
 
 ## 1. Overview
 
 This repository holds the source and the generated pages of the personal portfolio of
-**Willian Pina**, presented on the site as a Data & AI leader — AI Strategy, Analytics
-Governance, Decision Intelligence and Geospatial AI — and Operations Support Coordinator
-for Data, AI and Geospatial Intelligence at CENSIPAM, aligned with his LinkedIn profile.
+**Willian Pina**, presented as a Data & AI leader: AI Strategy, Analytics Governance,
+Decision Intelligence and Geospatial AI.
 
-The site is a static website: the pages served by GitHub Pages are plain HTML and CSS,
-produced locally by a Python build script from Markdown content files, one set per language.
+The narrative is organized by capability, not by a career-switch story:
+
+- More than 20 years of leadership, planning, risk analysis and strategic intelligence
+  (Brazilian Army, 2002–2024; Head of Intelligence Subsection, 2017–2024).
+- Formal technical training: MSc in Data Science, University of Colorado Boulder
+  (2023–2025, GPA 3.98) and postgraduate degree in Artificial Intelligence,
+  Mackenzie Presbyterian University (2021–2022).
+- Applied Data, AI and Geospatial Intelligence leadership at CENSIPAM
+  (Operations Support Coordinator since March 2025; multidisciplinary team of 6–10).
+
+The site is static. GitHub Pages serves the committed HTML. There is no Node build step.
 
 | Item | Value | Source |
 | --- | --- | --- |
-| Published URL (English, default) | https://willianpina.github.io/portifolio-pages/ | Verified online (HTTP 200) |
-| Published URL (Portuguese) | https://willianpina.github.io/portifolio-pages/index_pt.html | Verified online (HTTP 200) |
+| Published URL (English, default) | https://willianpina.github.io/portifolio-pages/ | GitHub Pages |
+| Published URL (Portuguese) | https://willianpina.github.io/portifolio-pages/index_pt.html | GitHub Pages |
 | Default branch | `master` | Repository branches |
-| Project cards in the content sources | 20 per language | [`content/en/projects.md`](content/en/projects.md), [`content/pt/projects.md`](content/pt/projects.md) |
-| Project cards on the published English page | 20 | [`index.html`](index.html) |
+| Public catalog cards | 21 per language | [`content/en/projects.md`](content/en/projects.md), [`content/pt/projects.md`](content/pt/projects.md) |
 | Build dependencies | `jinja2`, `markdown` | [`build.py`](build.py) |
 
 ---
@@ -61,20 +68,21 @@ produced locally by a Python build script from Markdown content files, one set p
 ## 2. Bilingual content model
 
 Each language has its own content folder. `build.py` renders the Markdown files of each
-folder (Markdown is first rendered as a Jinja2 template, so `{{ year }}` is replaced by the
-current year), converts them to HTML with the `extra` and `smarty` extensions, and injects
-the sections into the shared template [`templates/base.html`](templates/base.html).
+folder (Markdown is first rendered as a Jinja2 template, so `{{ year }}` is replaced),
+converts them to HTML with the `extra` and `smarty` extensions, and injects the sections
+into [`templates/base.html`](templates/base.html).
 
-| Language | Content folder | Output page | Page title | Hero subtitle |
-| --- | --- | --- | --- | --- |
-| English | [`content/en/`](content/en) | [`index.html`](index.html) | Willian Pina \| Data & AI Leadership Portfolio | Data & AI Leader · AI Strategy · Analytics Governance · Decision Intelligence · Geospatial AI |
-| Portuguese | [`content/pt/`](content/pt) | [`index_pt.html`](index_pt.html) | Willian Pina \| Portfólio de Liderança em Dados e IA | Líder de Dados e IA · Estratégia de IA · Governança de Analytics · Inteligência de Decisão · IA Geoespacial |
+| Language | Content folder | Output page | Page title |
+| --- | --- | --- | --- |
+| English | [`content/en/`](content/en) | [`index.html`](index.html) | Willian Pina \| Data & AI Leadership Portfolio |
+| Portuguese | [`content/pt/`](content/pt) | [`index_pt.html`](index_pt.html) | Willian Pina \| Portfólio de Liderança em Dados e IA |
 
-The header of every page provides a language switch (**ENGLISH | PORTUGUÊS**) linking
-`index.html` and `index_pt.html`.
+The sticky header provides the brand mark, section anchors, language switch (`EN | PT`)
+and a Light / Dark theme toggle. Theme preference is stored in `localStorage` and
+defaults to `prefers-color-scheme` on first visit. A tiny inline script in `<head>`
+sets the theme before CSS loads.
 
-`index-og.html` is an auxiliary page with Open Graph metadata (title *Willian Pina — Data & AI Leadership Portfolio*, cover `images/og-cover.png`, 1200 × 630) that redirects to
-`index.html`.
+`index-og.html` carries Open Graph metadata and redirects to `index.html`.
 
 ---
 
@@ -82,74 +90,80 @@ The header of every page provides a language switch (**ENGLISH | PORTUGUÊS**) l
 
 | Section | Content | Source (EN / PT) |
 | --- | --- | --- |
-| Hero | Name, subtitle and links to LinkedIn, GitHub and e-mail | [`content/en/hero.md`](content/en/hero.md) · [`content/pt/hero.md`](content/pt/hero.md) |
-| About / Sobre Mim | Profile summary, location (Brazil), focus areas, languages (Portuguese native, English advanced) and technical skills bars | [`content/en/about.md`](content/en/about.md) · [`content/pt/about.md`](content/pt/about.md) |
-| My Journey / Minha Jornada | Education, professional experience and certifications on timelines | [`content/en/journey.md`](content/en/journey.md) · [`content/pt/journey.md`](content/pt/journey.md) |
-| Projects / Projetos | Card grid with image, description, tags, links and category filters | [`content/en/projects.md`](content/en/projects.md) · [`content/pt/projects.md`](content/pt/projects.md) |
-| Footer | Copyright line with the current year | [`content/en/footer.md`](content/en/footer.md) · [`content/pt/footer.md`](content/pt/footer.md) |
+| Hero | Typographic thesis, CTAs and framed portrait | [`templates/base.html`](templates/base.html) · [`build.py`](build.py) |
+| Objective signals | Four hairline indicators | [`build.py`](build.py) |
+| 01 / Leadership | Executive summary and four capability cards | [`content/en/leadership.md`](content/en/leadership.md) · [`content/pt/leadership.md`](content/pt/leadership.md) |
+| 02 / Projects | Three flagship dossiers and a filterable public catalog | [`content/en/projects.md`](content/en/projects.md) · [`content/pt/projects.md`](content/pt/projects.md) |
+| 03 / Technical fluency | Four-domain capability matrix, without percentage bars | [`content/en/stack.md`](content/en/stack.md) · [`content/pt/stack.md`](content/pt/stack.md) |
+| 04 / Trajectory | Timeline and academic credentials | [`content/en/journey.md`](content/en/journey.md) · [`content/pt/journey.md`](content/pt/journey.md) |
+| Contact | Availability line and monochrome SVG icons | [`templates/base.html`](templates/base.html) · footer Markdown |
 
-Technical skills listed in the About section: Python, SQL, Machine Learning, Geospatial AI,
-GIS Tools and Generative AI.
-
-Category filters available on the project grid: **All**, **Geospatial AI**, **Computer Vision**,
-**NLP**, **Generative AI**, **Machine Learning**, **Data Analysis** and **Master's**.
+Catalog filters: **All**, **Geospatial AI**, **Computer Vision**, **NLP & GenAI**,
+**Full-Stack & Data**, **Governance & Policy**.
 
 ---
 
 ## 4. Project catalog
 
-Projects as defined in [`content/en/projects.md`](content/en/projects.md), in source order.
+Flagship dossiers, in homepage order:
 
-| # | Project | Categories (filter) | Tags | Links |
-| ---: | --- | --- | --- | --- |
-| 1 | Geospatial Analysis of Housing Data — Brasília (DF) | Machine Learning · Geospatial AI · Data Analysis | Geospatial AI · Real Estate Analytics · OpenStreetMap | [GitHub](https://github.com/willianpina/Geospatial_Analysis_of_Housing_data) |
-| 2 | Analysis of the Impacts of COVID-19 | Master's · Data Analysis | Master's · Data Science · Statistics · R Language | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/Analysis%20of%20the%20Impacts%20of%20COVID-19) · [Dataset](https://github.com/CSSEGISandData/COVID-19) |
-| 3 | BBC News Classification | Master's · Machine Learning · NLP | Unsupervised Learning · Matrix Factorization · NLP | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/BBC%20News%20Classification) |
-| 4 | Metastatic Cancer Detection in Digital Pathology Images | Master's · Computer Vision · Machine Learning | Computer Vision · TensorFlow · Medical Imaging | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/CNN%20Cancer%20Detection%20Project/CNN_Cancer_Detection_Project.ipynb) |
-| 5 | Data Scientist Job Market Analysis | Data Analysis · Master's | Data Analysis · Data Visualization · Job Market Analytics | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Data%20Scientist%20Job%20Market%20UK/Final_Project.ipynb) |
-| 6 | Predictive Analysis of ENEM 2022 | Master's · Machine Learning · Data Analysis | Supervised Learning · Data Science | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/ENEM%202022%20-%20Project/ENEM_2022_Project.ipynb) |
-| 7 | Monet-Style Image Generation with Generative Adversarial Networks | Computer Vision · Generative AI · Machine Learning · Master's | Deep Learning · Computer Vision · TensorFlow | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/GAN%20Project/GAN-Project.ipynb) |
-| 8 | Invasive Species Monitoring | Computer Vision · Machine Learning · Master's | CNN · Computer Vision · TensorFlow | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Invasive%20Species%20Monitoring/Invasive-%20Species-Monitoring-Project.ipynb) |
-| 9 | Disaster Tweet Classification | NLP · Machine Learning · Master's | Text Classification · Machine Learning · TensorFlow | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/NLP%20Disaster%20Tweets%20Kaggle%20Mini-Project/NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb) |
-| 10 | New York City Shooting Incident Analysis | Data Analysis · Master's | Data Analysis · Data Visualization · R Language | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/NYPD%20Shotting%20Incidents%20Project) |
-| 11 | Single-Cell Perturbation Analysis | Data Analysis · Machine Learning · Master's | Unsupervised Learning · Bioinformatics · K-Means | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Open%20Problems%20Single%20Cell%20Perturbation%20-%20Project/OPEN%20PROBLEMS%20SINGLE%20CELL%20PERTURBATIONS%20_MSDS.ipynb) |
-| 12 | Global Renewable Energy Market Analysis and Projections to 2030 | Data Analysis · Machine Learning | Time Series · Sustainability · Data Science | [GitHub](https://github.com/willianpina/Freelancer_Projects/blob/main/Energy%20Market%20Data%20Analysis/energy-market-data-analysis_version2.ipynb) |
-| 13 | Convolutional Neural Network Optimization on CIFAR-100 | Computer Vision · Machine Learning | Deep Learning · Computer Vision · Model Optimization | [GitHub](https://github.com/willianpina/Freelancer_Projects/blob/main/ML%20Model%20Optimization/FINAL_PROJECT23_V1.ipynb) |
-| 14 | Geospatial Analysis for Detecting Hidden Illegal Mining in Sararé | Machine Learning · Geospatial AI | Geospatial AI · Remote Sensing · Satellite Imagery | [GitHub](https://github.com/willianpina/Operational-Geospatial-Model-Sarare/tree/master) |
-| 15 | Illegal Mining Structure Detection in the Sararé Indigenous Territory | Computer Vision · Machine Learning · Geospatial AI | Geospatial AI · Computer Vision · Environmental Monitoring | [GitHub](https://github.com/willianpina/Sarare-MiningStructureDetection) |
-| 16 | Customer Satisfaction Analysis at British Airways | Data Analysis · Machine Learning | Data Science · Machine Learning · Customer Satisfaction Analysis | [GitHub](https://github.com/willianpina/British_Airlines/tree/master) · [Reviews Data Analysis](https://github.com/willianpina/Forage_Projects/blob/main/BRITISH%20AIRWAYS/reviews.ipynb) |
-| 17 | PDF Summarizer with Text-to-Speech Conversion | NLP · Generative AI | NLP · Streamlit · Text-to-Speech | [GitHub](https://github.com/willianpina/summarize_large_pdf) · [App](https://huggingface.co/spaces/willianpina/summarizer_pdf) |
-| 18 | Cloud Data Analytics for Fintech with BigQuery and SQL | Data Analysis | Cloud Analytics · BigQuery · SQL · Data Analysis | [GitHub](https://github.com/willianpina/cloud-data-analytics-fintech/tree/master) |
-| 19 | SpaceX Launch Landing Prediction | Machine Learning · Data Analysis | Machine Learning · Data Science · Plotly Dash | [GitHub](https://github.com/willianpina/SpaceX-Launch-Landing-Prediction-Analysis) |
-| 20 | SkyTrax Analytics | Data Analysis · Machine Learning · NLP | Data Analytics · NLP · Machine Learning | [GitHub](https://github.com/willianpina/SkyTrax_Project) |
+1. [`Geospatial_Analysis_of_Housing_data`](https://github.com/willianpina/Geospatial_Analysis_of_Housing_data) — Brasília housing prices and OpenStreetMap spatial features.
+2. [`terralens`](https://github.com/willianpina/terralens) — Auditable territorial intelligence over CAR and MapBiomas Alerta.
+3. [`Sarare-MiningStructureDetection`](https://github.com/willianpina/Sarare-MiningStructureDetection) — Validated proof of concept for illegal mining detection with YOLO.
+
+The catalog keeps every previously published public project and adds Terralens.
+
+| # | Project | Filters | Links |
+| ---: | --- | --- | --- |
+| 1 | Geospatial Analysis of Housing Data — Brasília (DF) | Geospatial AI · Full-Stack & Data | [GitHub](https://github.com/willianpina/Geospatial_Analysis_of_Housing_data) |
+| 2 | Terralens — Auditable territorial intelligence | Geospatial AI · Full-Stack & Data · Governance & Policy · NLP & GenAI | [GitHub](https://github.com/willianpina/terralens) |
+| 3 | Illegal Mining Structure Detection in the Sararé Indigenous Territory | Geospatial AI · Computer Vision | [GitHub](https://github.com/willianpina/Sarare-MiningStructureDetection) |
+| 4 | Geospatial Analysis for Detecting Hidden Illegal Mining in Sararé | Geospatial AI · Governance & Policy | [GitHub](https://github.com/willianpina/Operational-Geospatial-Model-Sarare/tree/master) |
+| 5 | Analysis of the Impacts of COVID-19 | Full-Stack & Data · Governance & Policy | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/Analysis%20of%20the%20Impacts%20of%20COVID-19) · [Dataset](https://github.com/CSSEGISandData/COVID-19) |
+| 6 | BBC News Classification | NLP & GenAI | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/BBC%20News%20Classification) |
+| 7 | Metastatic Cancer Detection in Digital Pathology Images | Computer Vision | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/CNN%20Cancer%20Detection%20Project/CNN_Cancer_Detection_Project.ipynb) |
+| 8 | Data Scientist Job Market Analysis | Full-Stack & Data | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Data%20Scientist%20Job%20Market%20UK/Final_Project.ipynb) |
+| 9 | Predictive Analysis of ENEM 2022 | Full-Stack & Data · Governance & Policy | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/ENEM%202022%20-%20Project/ENEM_2022_Project.ipynb) |
+| 10 | Monet-Style Image Generation with Generative Adversarial Networks | Computer Vision · NLP & GenAI | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/GAN%20Project/GAN-Project.ipynb) |
+| 11 | Invasive Species Monitoring | Computer Vision · Geospatial AI | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Invasive%20Species%20Monitoring/Invasive-%20Species-Monitoring-Project.ipynb) |
+| 12 | Disaster Tweet Classification | NLP & GenAI | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/NLP%20Disaster%20Tweets%20Kaggle%20Mini-Project/NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb) |
+| 13 | New York City Shooting Incident Analysis | Full-Stack & Data · Governance & Policy · Geospatial AI | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/NYPD%20Shotting%20Incidents%20Project) |
+| 14 | Single-Cell Perturbation Analysis | Full-Stack & Data | [GitHub](https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Open%20Problems%20Single%20Cell%20Perturbation%20-%20Project/OPEN%20PROBLEMS%20SINGLE%20CELL%20PERTURBATIONS%20_MSDS.ipynb) |
+| 15 | Global Renewable Energy Market Analysis and Projections to 2030 | Full-Stack & Data | [GitHub](https://github.com/willianpina/Freelancer_Projects/blob/main/Energy%20Market%20Data%20Analysis/energy-market-data-analysis_version2.ipynb) |
+| 16 | Convolutional Neural Network Optimization on CIFAR-100 | Computer Vision | [GitHub](https://github.com/willianpina/Freelancer_Projects/blob/main/ML%20Model%20Optimization/FINAL_PROJECT23_V1.ipynb) |
+| 17 | Customer Satisfaction Analysis at British Airways | Full-Stack & Data · NLP & GenAI | [GitHub](https://github.com/willianpina/British_Airlines/tree/master) · [Reviews](https://github.com/willianpina/Forage_Projects/blob/main/BRITISH%20AIRWAYS/reviews.ipynb) |
+| 18 | PDF Summarizer with Text-to-Speech Conversion | NLP & GenAI · Full-Stack & Data | [GitHub](https://github.com/willianpina/summarize_large_pdf) · [App](https://huggingface.co/spaces/willianpina/summarizer_pdf) |
+| 19 | Cloud Data Analytics for Fintech with BigQuery and SQL | Full-Stack & Data | [GitHub](https://github.com/willianpina/cloud-data-analytics-fintech/tree/master) |
+| 20 | SpaceX Launch Landing Prediction | Full-Stack & Data · Geospatial AI | [GitHub](https://github.com/willianpina/SpaceX-Launch-Landing-Prediction-Analysis) |
+| 21 | SkyTrax Analytics | Full-Stack & Data · NLP & GenAI | [GitHub](https://github.com/willianpina/SkyTrax_Project) |
 
 ---
 
 ## 5. Build and publication
 
-Requirements: Python 3 with `jinja2` and `markdown` (no `requirements.txt` is versioned).
+Requirements: Python 3 with `jinja2` and `markdown`.
 
 ```bash
 pip install jinja2 markdown
-python build.py
+python3 build.py
 ```
 
 `build.py` regenerates both pages:
 
 ```text
-Página gerada: index.html
-Página gerada: index_pt.html
-Site gerado com sucesso
+✔ Página gerada: index.html
+✔ Página gerada: index_pt.html
+✅ Site gerado com sucesso
 ```
 
-To preview locally, serve the repository root, for example:
+To preview locally:
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-The generated `index.html` and `index_pt.html` are committed to `master`, the default branch
-of the repository.
+Commit the generated `index.html` and `index_pt.html` with the source files.
+GitHub Pages serves `master` with no extra build step.
 
 ---
 
@@ -157,41 +171,35 @@ of the repository.
 
 ```text
 portifolio-pages/
-├── build.py                 # Static site generator (Jinja2 + Markdown), renders EN and PT
+├── build.py                 # Static site generator (Jinja2 + Markdown)
 ├── content/
-│   ├── en/                  # English content: about, hero, journey, projects, footer (.md)
-│   └── pt/                  # Portuguese content: about, hero, journey, projects, footer (.md)
+│   ├── en/                  # English: hero, leadership, projects, stack, journey, footer
+│   └── pt/                  # Portuguese equivalents
 ├── templates/
-│   └── base.html            # Shared HTML template (head, Open Graph, header, sections, footer)
+│   └── base.html            # Shared HTML template
 ├── static/
-│   └── style.css            # Site stylesheet
+│   ├── style.css            # Light / dark theme stylesheet
+│   └── app.js               # Theme, navigation and catalog filters
 ├── images/
-│   ├── hero.jpeg            # Hero background
+│   ├── hero.jpeg            # Portrait
 │   ├── og-cover.png         # Open Graph cover (1200 × 630)
-│   └── projects/            # Project card images
-├── icons/                   # LinkedIn, GitHub and e-mail icons
-├── index.html               # Generated English page (published)
-├── index_pt.html            # Generated Portuguese page (published)
-├── index-og.html            # Open Graph landing page redirecting to index.html
-└── .idea/                   # IDE configuration
+│   └── projects/            # Project images
+├── index.html               # Generated English page
+├── index_pt.html            # Generated Portuguese page
+├── index-og.html            # Open Graph landing page
+└── README.md
 ```
 
 ---
 
-## 7. Known implementation notes
+## 7. Design and accessibility notes
 
-These points were observed by rebuilding the site locally from the committed sources and
-comparing the output with the committed HTML files. They are recorded for traceability and
-are not changed by this documentation update.
-
-- **Page title:** the `<title>` of each generated page comes from `page_title` in
-  [`build.py`](build.py) (`{{ page_title }}` in the template), so the English and Portuguese
-  pages carry their own titles. Open Graph and Twitter titles are shared by both pages.
-
-- **Open Graph URL in the template:** [`templates/base.html`](templates/base.html) declares
-  `og:url` and `og:image` under `https://willianpina.github.io/portfolio-pages/` (without the
-  second "i"), which returns HTTP 404. [`index-og.html`](index-og.html) uses the correct
-  `https://willianpina.github.io/portifolio-pages/` path.
+- Light theme: background `#F6F7F8`, surfaces `#FFFFFF` / `#ECEFF2`, ink `#11161C` / `#525E6D`, accent `#1D4ED8`.
+- Dark theme: background `#0B0E11`, surfaces `#12161C` / `#171C24`, ink `#EDF1F5` / `#9AA4B2`, accent `#3B82F6`.
+- Typography: Inter for headings and body; IBM Plex Mono for eyebrows, indices, dates and tags.
+- Interactive controls use stronger borders so text and controls meet WCAG 2.2 AA contrast in both themes.
+- The portrait sits in its own column. No text is overlaid on the photograph.
+- Footer icons are inline monochrome SVGs.
 
 <div align="center">
 

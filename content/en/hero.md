@@ -1,2 +1,2 @@
-hero_intro: "I am"
-hero_subtitle: "Data & AI Leader · AI Strategy · Analytics Governance · Decision Intelligence · Geospatial AI"
+<p>BRASÍLIA, BR · DATA &amp; AI LEADERSHIP</p>
+<p>AI Strategy, Analytics Governance, Decision Intelligence &amp; Geospatial AI for complex operational environments.</p>
