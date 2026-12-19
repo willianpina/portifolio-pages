@@ -24,9 +24,16 @@
           <h4>Architecture / Approach</h4>
           <p>Combines 23k+ geocoded properties, IBGE boundaries and 64k+ OpenStreetMap points of interest. Distances to schools, hospitals, parks and other amenities enter linear and Random Forest models for comparison with non-spatial baselines.</p>
         </div>
-        <div>
+        <div class="dossier-field dossier-field--evidence">
           <h4>Public Evidence</h4>
-          <p><a href="https://github.com/willianpina/Geospatial_Analysis_of_Housing_data" target="_blank" rel="noopener noreferrer">github.com/willianpina/Geospatial_Analysis_of_Housing_data</a></p>
+          <a class="evidence-link" href="https://github.com/willianpina/Geospatial_Analysis_of_Housing_data" target="_blank" rel="noopener noreferrer">
+            <span class="evidence-meta">
+              <span class="evidence-source">GitHub</span>
+              <span class="evidence-external" aria-hidden="true">↗</span>
+            </span>
+            <span class="evidence-repo">willianpina/Geospatial_Analysis_of_Housing_data</span>
+            <span class="evidence-cta">Open repository</span>
+          </a>
         </div>
       </div>
     </div>
@@ -49,9 +56,16 @@
           <h4>Architecture / Approach</h4>
           <p>Ingests frozen public snapshots from SICAR, MapBiomas Alerta, IBAMA, PRODES and DETER into a read-only DuckDB store. Natural-language questions compile to a closed filter; batch screening and a municipal dashboard keep every fact traceable. The system is a reading of public bases, not an environmental opinion.</p>
         </div>
-        <div>
+        <div class="dossier-field dossier-field--evidence">
           <h4>Public Evidence</h4>
-          <p><a href="https://github.com/willianpina/terralens" target="_blank" rel="noopener noreferrer">github.com/willianpina/terralens</a></p>
+          <a class="evidence-link" href="https://github.com/willianpina/terralens" target="_blank" rel="noopener noreferrer">
+            <span class="evidence-meta">
+              <span class="evidence-source">GitHub</span>
+              <span class="evidence-external" aria-hidden="true">↗</span>
+            </span>
+            <span class="evidence-repo">willianpina/terralens</span>
+            <span class="evidence-cta">Open repository</span>
+          </a>
         </div>
       </div>
     </div>
@@ -74,9 +88,16 @@
           <h4>Architecture / Approach</h4>
           <p>Validated proof of concept: raster preparation, YOLO training, spatial non-maximum suppression and evaluation with IoU and distance metrics. The repository documents a research pipeline, not an enterprise production system.</p>
         </div>
-        <div>
+        <div class="dossier-field dossier-field--evidence">
           <h4>Public Evidence</h4>
-          <p><a href="https://github.com/willianpina/Sarare-MiningStructureDetection" target="_blank" rel="noopener noreferrer">github.com/willianpina/Sarare-MiningStructureDetection</a></p>
+          <a class="evidence-link" href="https://github.com/willianpina/Sarare-MiningStructureDetection" target="_blank" rel="noopener noreferrer">
+            <span class="evidence-meta">
+              <span class="evidence-source">GitHub</span>
+              <span class="evidence-external" aria-hidden="true">↗</span>
+            </span>
+            <span class="evidence-repo">willianpina/Sarare-MiningStructureDetection</span>
+            <span class="evidence-cta">Open repository</span>
+          </a>
         </div>
       </div>
     </div>
