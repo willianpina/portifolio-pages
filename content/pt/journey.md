@@ -53,19 +53,20 @@
 
         <div class="timeline-item">
           <span class="timeline-dot"></span>
-          <h4>Cientista de Dados & Coordenador de Analytics Operacional</h4>
+          <h4>Coordenador de Apoio às Operações — Dados, IA e Inteligência Geoespacial</h4>
           <p>
             CENSIPAM — Sistema Brasileiro de Vigilância e Proteção da Amazônia<br>
-            <small>(Ministério da Defesa)</small>
+            <small>(Ministério da Defesa)</small><br>
+            <small>Liderança de equipe multidisciplinar de 6 a 10 profissionais em análise de dados, inteligência e inteligência geoespacial</small>
           </p>
-          <span class="timeline-date">2025 – Atual</span>
+          <span class="timeline-date">Mar 2025 – Atual</span>
         </div>
 
         <div class="timeline-item">
           <span class="timeline-dot"></span>
-          <h4>Analista de Inteligência</h4>
-          <p>Inteligência Geoespacial e Operacional — Exército Brasileiro</p>
-          <span class="timeline-date">2012 – 2024</span>
+          <h4>Chefe da Subseção de Inteligência</h4>
+          <p>Liderança de equipes analíticas e assessoramento a comandantes sobre risco e planejamento — Exército Brasileiro</p>
+          <span class="timeline-date">2017 – 2024</span>
         </div>
 
         <div class="timeline-item">

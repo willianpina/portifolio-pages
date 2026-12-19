@@ -53,19 +53,20 @@
 
         <div class="timeline-item">
           <span class="timeline-dot"></span>
-          <h4>Data Scientist & Operations Analytics Coordinator</h4>
+          <h4>Operations Support Coordinator — Data, AI and Geospatial Intelligence</h4>
           <p>
             CENSIPAM — Brazilian Amazon Surveillance and Protection System<br>
-            <small>(Ministry of Defense)</small>
+            <small>(Ministry of Defense)</small><br>
+            <small>Leading a multidisciplinary team of 6–10 professionals in data analysis, intelligence and geospatial intelligence</small>
           </p>
-          <span class="timeline-date">2025 – Present</span>
+          <span class="timeline-date">Mar 2025 – Present</span>
         </div>
 
         <div class="timeline-item">
           <span class="timeline-dot"></span>
-          <h4>Intelligence Analyst</h4>
-          <p>Geospatial & Operational Intelligence — Brazilian Army</p>
-          <span class="timeline-date">2012 – 2024</span>
+          <h4>Head of Intelligence Subsection</h4>
+          <p>Leading analytical teams and advising commanders on risk and planning — Brazilian Army</p>
+          <span class="timeline-date">2017 – 2024</span>
         </div>
 
         <div class="timeline-item">
