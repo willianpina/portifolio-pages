@@ -17,15 +17,15 @@ template = env.get_template("base.html")
 SITE_CONTENT = {
     "pt": {
         "lang": "pt-BR",
-        "page_title": "Willian Pina | Portfólio em Ciência de Dados",
+        "page_title": "Willian Pina | Portfólio de Liderança em Dados e IA",
         "hero_intro": "Eu sou",
-        "hero_subtitle": "Entusiasta por dados, desafios e tecnologia.",
+        "hero_subtitle": "Líder de Dados e IA · Estratégia de IA · Governança de Analytics · Inteligência de Decisão · IA Geoespacial",
     },
     "en": {
         "lang": "en",
-        "page_title": "Willian Pina | Data Science Portfolio",
+        "page_title": "Willian Pina | Data & AI Leadership Portfolio",
         "hero_intro": "I am",
-        "hero_subtitle": "Passionate about data, challenges, and technology.",
+        "hero_subtitle": "Data & AI Leader · AI Strategy · Analytics Governance · Decision Intelligence · Geospatial AI",
     },
 }
 

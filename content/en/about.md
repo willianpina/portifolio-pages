@@ -12,20 +12,21 @@
       <h3>Hello,</h3>
     
       <p>
-        I am <strong>Willian Pina</strong>, a Data Scientist and Operational Analysis Coordinator,
-        with experience in Data Science, strategic analysis, and Artificial Intelligence
-        applied to geospatial contexts.
+        I am <strong>Willian Pina</strong>, a Data &amp; AI leader and Operations Support Coordinator
+        for Data, AI and Geospatial Intelligence at CENSIPAM, where I lead a multidisciplinary
+        team of 6 to 10 professionals.
       </p>
     
       <p>
-        I work at the intersection of data, technology, and decision-making,
-        coordinating and developing analytical solutions that support
-        operational and strategic decision-making in real-world, complex environments.
+        I work where data, artificial intelligence, and decision-making meet,
+        turning data, advanced analytics, and AI into capabilities aligned with
+        organisational priorities, with analytical governance and clear decision
+        support for senior leadership.
       </p>
     
       <div class="about-meta">
         <p><strong>Location:</strong> Brazil</p>
-        <p><strong>Focus:</strong> Data Science, Analytics, Operational & Strategic Analysis (Geospatial)</p>
+        <p><strong>Focus:</strong> AI Strategy, Analytics Governance, Decision Intelligence & Geospatial AI</p>
       </div>
     
       <div class="about-languages">

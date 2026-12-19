@@ -1,6 +1,6 @@
 <div align="center">
 
-# Willian Pina · Data Science & Geospatial AI Portfolio
+# Willian Pina · Data & AI Leadership Portfolio
 
 **Bilingual (English / Portuguese) personal portfolio site published on GitHub Pages.**
 
@@ -40,9 +40,9 @@ catalog of data science, machine learning, NLP, computer vision and geospatial A
 ## 1. Overview
 
 This repository holds the source and the generated pages of the personal portfolio of
-**Willian Pina**, described on the site as a Data Scientist and Operational Analysis
-Coordinator working at the intersection of data, technology and decision-making, with
-Artificial Intelligence applied to geospatial contexts.
+**Willian Pina**, presented on the site as a Data & AI leader — AI Strategy, Analytics
+Governance, Decision Intelligence and Geospatial AI — and Operations Support Coordinator
+for Data, AI and Geospatial Intelligence at CENSIPAM, aligned with his LinkedIn profile.
 
 The site is a static website: the pages served by GitHub Pages are plain HTML and CSS,
 produced locally by a Python build script from Markdown content files, one set per language.
@@ -67,14 +67,13 @@ the sections into the shared template [`templates/base.html`](templates/base.htm
 
 | Language | Content folder | Output page | Page title | Hero subtitle |
 | --- | --- | --- | --- | --- |
-| English | [`content/en/`](content/en) | [`index.html`](index.html) | Willian Pina \| Data Science Portfolio | Passionate about data, challenges, and technology. |
-| Portuguese | [`content/pt/`](content/pt) | [`index_pt.html`](index_pt.html) | Willian Pina \| Portfólio em Ciência de Dados | Entusiasta por dados, desafios e tecnologia. |
+| English | [`content/en/`](content/en) | [`index.html`](index.html) | Willian Pina \| Data & AI Leadership Portfolio | Data & AI Leader · AI Strategy · Analytics Governance · Decision Intelligence · Geospatial AI |
+| Portuguese | [`content/pt/`](content/pt) | [`index_pt.html`](index_pt.html) | Willian Pina \| Portfólio de Liderança em Dados e IA | Líder de Dados e IA · Estratégia de IA · Governança de Analytics · Inteligência de Decisão · IA Geoespacial |
 
 The header of every page provides a language switch (**ENGLISH | PORTUGUÊS**) linking
 `index.html` and `index_pt.html`.
 
-`index-og.html` is an auxiliary page with Open Graph metadata (title *Data Science &
-Geospatial AI Portfolio*, cover `images/og-cover.png`, 1200 × 630) that redirects to
+`index-og.html` is an auxiliary page with Open Graph metadata (title *Willian Pina — Data & AI Leadership Portfolio*, cover `images/og-cover.png`, 1200 × 630) that redirects to
 `index.html`.
 
 ---
@@ -185,6 +184,10 @@ These points were observed by rebuilding the site locally from the committed sou
 comparing the output with the committed HTML files. They are recorded for traceability and
 are not changed by this documentation update.
 
+- **Page title:** the `<title>` of each generated page comes from `page_title` in
+  [`build.py`](build.py) (`{{ page_title }}` in the template), so the English and Portuguese
+  pages carry their own titles. Open Graph and Twitter titles are shared by both pages.
+
 - **Open Graph URL in the template:** [`templates/base.html`](templates/base.html) declares
   `og:url` and `og:image` under `https://willianpina.github.io/portfolio-pages/` (without the
   second "i"), which returns HTTP 404. [`index-og.html`](index-og.html) uses the correct
@@ -192,6 +195,6 @@ are not changed by this documentation update.
 
 <div align="center">
 
-<sub>Willian Pina · Data Science & Geospatial AI Portfolio · English / Português</sub>
+<sub>Willian Pina · Data & AI Leadership Portfolio · English / Português</sub>
 
 </div>

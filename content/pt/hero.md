@@ -1,2 +1,2 @@
 hero_intro: "Eu sou"
-hero_subtitle: "Entusiasta por dados, desafios e tecnologia."
+hero_subtitle: "Líder de Dados e IA · Estratégia de IA · Governança de Analytics · Inteligência de Decisão · IA Geoespacial"

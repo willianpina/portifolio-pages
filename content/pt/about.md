@@ -12,20 +12,21 @@
       <h3>Olá,</h3>
     
       <p>
-        Sou <strong>Willian Pina</strong>, Cientista de Dados e Coordenador de Análise Operacional,
-        com experiência em Ciência de Dados, análise estratégica e Inteligência Artificial
-        aplicada a contextos geoespaciais.
+        Sou <strong>Willian Pina</strong>, líder de Dados e IA e Coordenador de Apoio às Operações
+        em Dados, IA e Inteligência Geoespacial no CENSIPAM, onde lidero uma equipe
+        multidisciplinar de 6 a 10 profissionais.
       </p>
     
       <p>
-        Atuo na interseção entre dados, tecnologia e tomada de decisão,
-        coordenando e desenvolvendo soluções analíticas voltadas ao apoio
-        operacional e estratégico em cenários reais e complexos.
+        Atuo onde dados, inteligência artificial e tomada de decisão se encontram,
+        transformando dados, analytics avançado e IA em capacidades alinhadas às
+        prioridades organizacionais, com governança analítica e apoio claro à
+        decisão da alta gestão.
       </p>
     
       <div class="about-meta">
         <p><strong>Localização:</strong> Brasil</p>
-        <p><strong>Foco:</strong> Ciência de Dados, Analytics, Análise Operacional & Estratégica (Geoespacial)</p>
+        <p><strong>Foco:</strong> Estratégia de IA, Governança de Analytics, Inteligência de Decisão & IA Geoespacial</p>
       </div>
     
       <div class="about-languages">
