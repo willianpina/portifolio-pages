@@ -1,2 +1,2 @@
-hero_intro: "Eu sou"
-hero_subtitle: "Líder de Dados e IA · Estratégia de IA · Governança de Analytics · Inteligência de Decisão · IA Geoespacial"
+<p>BRASÍLIA, BR · LIDERANÇA EM DADOS E IA</p>
+<p>Estratégia de IA, Governança de Analytics, Inteligência de Decisão e IA Geoespacial para ambientes operacionais complexos.</p>

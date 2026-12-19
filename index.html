@@ -1,15 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Data & AI leadership: AI strategy, analytics governance, decision intelligence and geospatial AI for complex operational environments.">
 
-  <!-- Open Graph / LinkedIn (PRIMEIRO) -->
+  <!-- Theme FOUC guard: must run before CSS -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <!-- Open Graph / LinkedIn -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Willian Pina — Data & AI Leadership Portfolio" />
-  <meta property="og:description" content="Data & AI leadership portfolio: AI strategy, analytics governance, decision intelligence and geospatial AI for public-sector decision-making." />
-  <meta property="og:url" content="https://willianpina.github.io/portfolio-pages/index.html" />
-  <meta property="og:image" content="https://willianpina.github.io/portfolio-pages/images/og-cover.png" />
-  <meta property="og:image:secure_url" content="https://willianpina.github.io/portfolio-pages/images/og-cover.png" />
+  <meta property="og:description" content="Data & AI leadership portfolio: AI strategy, analytics governance, decision intelligence and geospatial AI for complex operational environments." />
+  <meta property="og:url" content="https://willianpina.github.io/portifolio-pages/index.html" />
+  <meta property="og:image" content="https://willianpina.github.io/portifolio-pages/images/og-cover.png" />
+  <meta property="og:image:secure_url" content="https://willianpina.github.io/portifolio-pages/images/og-cover.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -17,827 +35,594 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Willian Pina — Data & AI Leadership Portfolio" />
-  <meta name="twitter:description" content="AI strategy, analytics governance, decision intelligence and geospatial AI for public-sector decision-making." />
-  <meta name="twitter:image" content="https://willianpina.github.io/portfolio-pages/images/og-cover.png" />
+  <meta name="twitter:description" content="AI strategy, analytics governance, decision intelligence and geospatial AI for complex operational environments." />
+  <meta name="twitter:image" content="https://willianpina.github.io/portifolio-pages/images/og-cover.png" />
 
-  <!-- SEO -->
   <title>Willian Pina | Data & AI Leadership Portfolio</title>
 
-  <!-- CSS (SEMPRE DEPOIS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/style.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="header">
-  <div class="header-right">
-    <nav class="lang-switch">
-      <a href="index.html">ENGLISH</a>
-      <span>|</span>
-      <a href="index_pt.html">PORTUGUÊS</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">WILLIAN PINA</a>
 
-<section class="hero">
-  <div class="hero-image"></div>
-  <div class="hero-overlay"></div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+        Menu
+      </button>
 
-  <div class="hero-content">
-    <div class="hero-text">
-      <span class="hero-accent"></span>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-site-nav>
+        <a href="#leadership">Leadership</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-      <h1 class="hero-title">
-        <span class="hero-intro">I am</span>
-        <span class="hero-name">Willian Pina</span>
-      </h1>
+      <div class="header-tools">
+        <nav class="lang-switch" aria-label="Language">
+          <a href="index.html" aria-current="page">EN</a>
+          <span aria-hidden="true">|</span>
+          <a href="index_pt.html">PT</a>
+        </nav>
 
-      <p class="hero-subtitle">
-        Data & AI Leader · AI Strategy · Analytics Governance · Decision Intelligence · Geospatial AI
-      </p>
-
-     <div class="hero-links">
-       <a href="https://www.linkedin.com/in/willianbotelho" target="_blank">
-         <img src="icons/linkedin.svg" alt="LinkedIn">
-       </a>
-
-       <a href="https://github.com/willianpina" target="_blank">
-         <img src="icons/github.jpg" alt="GitHub">
-       </a>
-
-       <a href="mailto:willianpina@hotmail.com">
-         <img src="icons/email.svg" alt="Email">
-       </a>
-     </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="about-section">
-
-  <div class="about-header">
-    <h2>About Me</h2>
-    <span class="section-accent"></span>
-  </div>
-
-  <div class="about-grid">
-
-    <!-- LEFT COLUMN -->
-    <div class="about-content">
-      <h3>Hello,</h3>
-
-      <p>
-        I am <strong>Willian Pina</strong>, a Data &amp; AI leader and Operations Support Coordinator
-        for Data, AI and Geospatial Intelligence at CENSIPAM, where I lead a multidisciplinary
-        team of 6 to 10 professionals.
-      </p>
-
-      <p>
-        I work where data, artificial intelligence, and decision-making meet,
-        turning data, advanced analytics, and AI into capabilities aligned with
-        organisational priorities, with analytical governance and clear decision
-        support for senior leadership.
-      </p>
-
-      <div class="about-meta">
-        <p><strong>Location:</strong> Brazil</p>
-        <p><strong>Focus:</strong> AI Strategy, Analytics Governance, Decision Intelligence & Geospatial AI</p>
-      </div>
-
-      <div class="about-languages">
-        <h4>Languages</h4>
-
-        <p>
-          <strong>Portuguese:</strong> Native
-        </p>
-        <p>
-          <strong>English:</strong> Advanced (Professional proficiency)
-        </p>
+        <div class="theme-toggle" role="group" aria-label="Theme">
+          <button type="button" data-theme-set="light">Light</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-theme-set="dark">Dark</button>
+        </div>
       </div>
     </div>
+  </header>
 
-
-  <!-- COLUNA DIREITA -->
-  <div class="about-skills">
-    <h3 class="skills-title">Technical Skills</h3>
-
-    <div class="skill">
-      <div class="skill-label">
-        <span>Python</span>
-        <span>90%</span>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <p class="eyebrow">BRASÍLIA, BR · DATA & AI LEADERSHIP</p>
+        <h1 id="hero-name">Willian Pina</h1>
+        <p class="hero-thesis">AI Strategy, Analytics Governance, Decision Intelligence & Geospatial AI for complex operational environments.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#projects">Explore Public Systems</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/willianbotelho/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
       </div>
-      <div class="skill-bar">
-        <div style="width: 90%"></div>
+      <figure class="hero-portrait">
+        <img src="images/hero.jpeg" alt="Portrait of Willian Pina" width="640" height="800">
+      </figure>
+    </section>
+
+    <section class="kpi-strip" aria-label="Leadership">
+      
+      <div class="kpi-item">
+        <p class="kpi-value">20+ Years</p>
+        <p class="kpi-label">Leadership, planning & strategic decision support</p>
+      </div>
+      
+      <div class="kpi-item">
+        <p class="kpi-value">6–10</p>
+        <p class="kpi-label">Multidisciplinary Data, AI & GeoAI team at CENSIPAM</p>
+      </div>
+      
+      <div class="kpi-item">
+        <p class="kpi-value">3.98 GPA</p>
+        <p class="kpi-label">MSc in Data Science, CU Boulder (2025)</p>
+      </div>
+      
+      <div class="kpi-item">
+        <p class="kpi-value">PT · EN</p>
+        <p class="kpi-label">Native Portuguese · Business-Fluent English</p>
+      </div>
+      
+    </section>
+
+    <section id="leadership" class="section">
+      <p class="section-index">01 / LEADERSHIP &amp; GOVERNANCE</p>
+<h2>Leadership, governance, and decision support</h2>
+<p class="section-lead">
+  Willian Pina leads Data, AI and Geospatial Intelligence work for complex public operational environments.
+  The practice combines more than 20 years of leadership, planning, risk analysis and strategic intelligence
+  in the Brazilian Army (2002–2024), including eight years as Head of an Intelligence Subsection (2017–2024),
+  with formal training in data science and AI: an MSc in Data Science from the University of Colorado Boulder
+  (2023–2025, GPA 3.98) and a postgraduate degree in Artificial Intelligence from Mackenzie Presbyterian University
+  (2021–2022). Since March 2025 he has served as Operations Support Coordinator at CENSIPAM, leading a
+  multidisciplinary team of 6–10 professionals across the Legal Amazon.
+</p>
+
+<div class="card-grid">
+  <article class="hairline-card">
+    <h3>AI &amp; Data Strategy</h3>
+    <p>Public missions need analytical and AI portfolios ranked by value, feasibility and operational risk.</p>
+    <p>Translate strategic priorities into sequenced capabilities and keep investment decisions explicit.</p>
+  </article>
+  <article class="hairline-card">
+    <h3>Analytics Governance</h3>
+    <p>Shared analytical products fail when standards, information quality and access remain informal.</p>
+    <p>Set analytical standards, quality rules and access controls for products used across teams and agencies.</p>
+  </article>
+  <article class="hairline-card">
+    <h3>Decision Intelligence</h3>
+    <p>Senior leaders need auditable assessments, with sources and limits, rather than isolated model outputs.</p>
+    <p>Convert operational, environmental and geospatial evidence into decision products that can be reviewed.</p>
+  </article>
+  <article class="hairline-card">
+    <h3>Team Leadership &amp; Adoption</h3>
+    <p>Technical capability stalls without multidisciplinary leadership and adoption in the operating environment.</p>
+    <p>Lead teams of 6–10 at CENSIPAM, after eight years leading an intelligence subsection, and build shared practice through coordination and training.</p>
+  </article>
+</div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="section-index">02 / AUDITED PUBLIC SYSTEMS &amp; RESEARCH</p>
+<h2>Public systems and research</h2>
+<p class="section-lead">
+  Public repositories only. Each flagship is presented as decision context, architecture or approach, and public evidence.
+  Sararé mining detection is a validated proof of concept.
+</p>
+
+<p class="subsection-label mono">FLAGSHIP DOSSIERS</p>
+<div class="dossier-list">
+  <article class="dossier">
+    <img src="images/projects/Geospatial_Analysis_of_Housing_Data.png" alt="Geospatial Analysis of Housing Data — Brasília">
+    <div class="dossier-body">
+      <div class="dossier-head">
+        <span class="dossier-id">01</span>
+        <h3>Geospatial_Analysis_of_Housing_data</h3>
+        <span class="pill">Public repository</span>
+      </div>
+      <div class="dossier-fields">
+        <div>
+          <h4>Decision Context</h4>
+          <p>Housing prices in Brasília depend on both property attributes and location. Decision-makers need to see how access to urban amenities changes value, beyond a purely tabular model.</p>
+        </div>
+        <div>
+          <h4>Architecture / Approach</h4>
+          <p>Combines 23k+ geocoded properties, IBGE boundaries and 64k+ OpenStreetMap points of interest. Distances to schools, hospitals, parks and other amenities enter linear and Random Forest models for comparison with non-spatial baselines.</p>
+        </div>
+        <div>
+          <h4>Public Evidence</h4>
+          <p><a href="https://github.com/willianpina/Geospatial_Analysis_of_Housing_data" target="_blank" rel="noopener noreferrer">github.com/willianpina/Geospatial_Analysis_of_Housing_data</a></p>
+        </div>
       </div>
     </div>
+  </article>
 
-    <div class="skill">
-      <div class="skill-label">
-        <span>SQL</span>
-        <span>85%</span>
+  <article class="dossier">
+    <img src="images/projects/terralens.png" alt="Terralens municipal dashboard for Sorriso, Mato Grosso">
+    <div class="dossier-body">
+      <div class="dossier-head">
+        <span class="dossier-id">02</span>
+        <h3>terralens</h3>
+        <span class="pill">Public repository</span>
       </div>
-      <div class="skill-bar">
-        <div style="width: 85%"></div>
+      <div class="dossier-fields">
+        <div>
+          <h4>Decision Context</h4>
+          <p>Rural Environmental Registry (CAR) perimeters and deforestation alerts live in separate public bases. Credit, inspection, regularization and research users need an auditable reading of those facts, with source, date and license attached.</p>
+        </div>
+        <div>
+          <h4>Architecture / Approach</h4>
+          <p>Ingests frozen public snapshots from SICAR, MapBiomas Alerta, IBAMA, PRODES and DETER into a read-only DuckDB store. Natural-language questions compile to a closed filter; batch screening and a municipal dashboard keep every fact traceable. The system is a reading of public bases, not an environmental opinion.</p>
+        </div>
+        <div>
+          <h4>Public Evidence</h4>
+          <p><a href="https://github.com/willianpina/terralens" target="_blank" rel="noopener noreferrer">github.com/willianpina/terralens</a></p>
+        </div>
       </div>
     </div>
+  </article>
 
-    <div class="skill">
-      <div class="skill-label">
-        <span>Machine Learning</span>
-        <span>80%</span>
+  <article class="dossier">
+    <img src="images/projects/Sarare_Mining_Structure_Detection.jpg" alt="Sararé mining structure detection">
+    <div class="dossier-body">
+      <div class="dossier-head">
+        <span class="dossier-id">03</span>
+        <h3>Sarare-MiningStructureDetection</h3>
+        <span class="pill">Proof of Concept</span>
       </div>
-      <div class="skill-bar">
-        <div style="width: 80%"></div>
+      <div class="dossier-fields">
+        <div>
+          <h4>Decision Context</h4>
+          <p>Environmental monitoring in the Sararé Indigenous Territory needs a repeatable way to test whether illegal mining structures and machinery can be detected in high-resolution satellite imagery.</p>
+        </div>
+        <div>
+          <h4>Architecture / Approach</h4>
+          <p>Validated proof of concept: raster preparation, YOLO training, spatial non-maximum suppression and evaluation with IoU and distance metrics. The repository documents a research pipeline, not an enterprise production system.</p>
+        </div>
+        <div>
+          <h4>Public Evidence</h4>
+          <p><a href="https://github.com/willianpina/Sarare-MiningStructureDetection" target="_blank" rel="noopener noreferrer">github.com/willianpina/Sarare-MiningStructureDetection</a></p>
+        </div>
       </div>
     </div>
-
-    <div class="skill">
-      <div class="skill-label">
-        <span>Geospatial AI</span>
-        <span>75%</span>
-      </div>
-      <div class="skill-bar">
-        <div style="width: 75%"></div>
-      </div>
-    </div>
-
-    <div class="skill">
-      <div class="skill-label">
-        <span>GIS Tools</span>
-        <span>70%</span>
-      </div>
-      <div class="skill-bar">
-        <div style="width: 75%"></div>
-      </div>
-    </div>
-
-    <div class="skill">
-      <div class="skill-label">
-        <span>Generative IA</span>
-        <span>65%</span>
-      </div>
-      <div class="skill-bar">
-        <div style="width: 65%"></div>
-      </div>
-    </div>
-
-  </div>
-
+  </article>
 </div>
 
-</div>
-</section>
-
-<div class="section-divider"></div>
-
-<section id="journey">
-  <div class="journey-section">
-
-  <div class="journey-header">
-    <h2>My Journey</h2>
-    <span class="section-accent"></span>
-  </div>
-
-  <!-- ================= MAIN JOURNEY ================= -->
-  <div class="journey-grid journey-main">
-
-    <!-- EDUCATION -->
-    <div class="journey-column">
-      <h3 class="journey-title">🎓 Education</h3>
-
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <span class="timeline-dot"></span>
-          <h4>MSc in Data Science</h4>
-          <p>University of Colorado Boulder — Computer Science</p>
-          <span class="timeline-date">2023 – 2025</span>
-        </div>
-
-        <div class="timeline-item">
-          <span class="timeline-dot"></span>
-          <h4>Postgraduate in Data Science (Specialization)</h4>
-          <p>University of Colorado Boulder — Computer Science</p>
-          <span class="timeline-date">2023 – 2024</span>
-        </div>
-
-        <div class="timeline-item">
-          <span class="timeline-dot"></span>
-          <h4>Postgraduate in Artificial Intelligence</h4>
-          <p>Mackenzie Presbyterian University — Engineering & Technology</p>
-          <span class="timeline-date">2022</span>
-        </div>
-
-        <div class="timeline-item">
-          <span class="timeline-dot"></span>
-          <h4>Bachelor in Military Sciences</h4>
-          <p>Brazilian Military Academy (AMAN)</p>
-          <span class="timeline-date">1999 – 2002</span>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- EXPERIENCE -->
-    <div class="journey-column">
-      <h3 class="journey-title">💼 Experience</h3>
-
-      <div class="timeline">
-
-        <div class="timeline-item">
-          <span class="timeline-dot"></span>
-          <h4>Operations Support Coordinator — Data, AI and Geospatial Intelligence</h4>
-          <p>
-            CENSIPAM — Brazilian Amazon Surveillance and Protection System<br>
-            <small>(Ministry of Defense)</small><br>
-            <small>Leading a multidisciplinary team of 6–10 professionals in data analysis, intelligence and geospatial intelligence</small>
-          </p>
-          <span class="timeline-date">Mar 2025 – Present</span>
-        </div>
-
-        <div class="timeline-item">
-          <span class="timeline-dot"></span>
-          <h4>Head of Intelligence Subsection</h4>
-          <p>Leading analytical teams and advising commanders on risk and planning — Brazilian Army</p>
-          <span class="timeline-date">2017 – 2024</span>
-        </div>
-
-        <div class="timeline-item">
-          <span class="timeline-dot"></span>
-          <h4>Brazilian Army Officer</h4>
-          <p>Leadership, planning and operations</p>
-          <span class="timeline-date">2003 – 2016</span>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-
-  <!-- ================= CERTIFICATIONS (SUBSECTION) ================= -->
-  <div class="journey-certifications">
-
-    <h3 class="journey-title">📜 Certifications</h3>
-
-    <div class="certifications-grid">
-
-      <!-- CORE -->
-      <div class="cert-group">
-        <h5>Core Certifications</h5>
-        <ul>
-          <li>
-            <strong>IBM Data Science Professional Certificate</strong><br>
-            <span>IBM — 2026</span>
-          </li>
-        </ul>
-      </div>
-
-      <!-- PROFESSIONAL PROGRAMS -->
-      <div class="cert-group">
-        <h5>Professional Programs</h5>
-        <ul>
-          <li> AWS Cloud Support Associate — 2026 </li>
-          <li>Google Data Analytics — 2024</li>
-          <li>Google Advanced Data Analytics — 2024</li>
-          <li>Google Business Intelligence — 2024</li>
-          <li>Google Project Management — 2024</li>
-          <li>AWS Academy — Cloud Foundations — 2024</li>
-          <li>AWS Academy — Cloud Architecting — 2024</li>
-        </ul>
-      </div>
-
-      <!-- ADDITIONAL -->
-      <div class="cert-group">
-        <h5>Additional Training</h5>
-        <ul>
-          <li>Fundamentals of GIS (National Geospatial Intelligence College)  — 2025</li>
-          <li>Introduction to MongoDB — 2024</li>
-          <li>Google Cybersecurity — 2024</li>
-          <li>Google Prompt Essentials — 2024</li>
-          <li>Google Cloud Data Analytics — 2026</li>
-        </ul>
-      </div>
-
-    </div>
-
-  </div>
-
-</div>
-</section>
-
-<div class="section-divider"></div>
-
-<section id="projects">
-  <div class="projects-section">
-
-  <!-- HEADER -->
-  <div class="projects-header">
-    <h2>Projects</h2>
-    <span class="section-accent"></span>
-  </div>
-
-<!-- FILTERS -->
-<div class="projects-filters">
-  <button class="active" data-filter="all">All</button>
-  <button data-filter="geospatial">Geospatial AI</button>
-  <button data-filter="cv">Computer Vision</button>
-  <button data-filter="nlp">NLP</button>
-  <button data-filter="genai">Generative AI</button>
-  <button data-filter="ml">Machine Learning</button>
-  <button data-filter="analysis">Data Analysis</button>
-  <button data-filter="msc">Master's</button>
+<p class="subsection-label mono">FULL PUBLIC CATALOG</p>
+<div class="projects-filters" role="toolbar" aria-label="Project filters">
+  <button class="active" type="button" data-filter="all" aria-pressed="true">All</button>
+  <button type="button" data-filter="geospatial" aria-pressed="false">Geospatial AI</button>
+  <button type="button" data-filter="cv" aria-pressed="false">Computer Vision</button>
+  <button type="button" data-filter="nlp" aria-pressed="false">NLP &amp; GenAI</button>
+  <button type="button" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; Data</button>
+  <button type="button" data-filter="governance" aria-pressed="false">Governance &amp; Policy</button>
 </div>
 
+<div class="catalog-grid">
+  <article class="catalog-card" data-category="geospatial fullstack">
+    <img src="images/projects/Geospatial_Analysis_of_Housing_Data.png" alt="Geospatial Analysis of Housing Data">
+    <div class="catalog-body">
+      <p class="catalog-kicker">GEOSPATIAL AI · FULL-STACK &amp; DATA</p>
+      <h3>Geospatial Analysis of Housing Data — Brasília (DF)</h3>
+      <p>Geospatial analysis of real estate prices in Brasília using property features, location, and OpenStreetMap points of interest.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/Geospatial_Analysis_of_Housing_data" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
+  <article class="catalog-card" data-category="geospatial fullstack governance nlp">
+    <img src="images/projects/terralens.png" alt="Terralens">
+    <div class="catalog-body">
+      <p class="catalog-kicker">GEOSPATIAL AI · GOVERNANCE &amp; POLICY</p>
+      <h3>Terralens — Auditable territorial intelligence</h3>
+      <p>Auditable territorial intelligence over CAR and MapBiomas Alerta, with natural-language queries, batch screening and a municipal dashboard.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/terralens" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
-  <!-- GRID -->
-  <div class="projects-grid">
+  <article class="catalog-card" data-category="geospatial cv">
+    <img src="images/projects/Sarare_Mining_Structure_Detection.jpg" alt="Sararé Mining Structure Detection">
+    <div class="catalog-body">
+      <p class="catalog-kicker">GEOSPATIAL AI · COMPUTER VISION · PROOF OF CONCEPT</p>
+      <h3>Illegal Mining Structure Detection in the Sararé Indigenous Territory</h3>
+      <p>Validated proof of concept for detecting illegal mining structures and machinery in satellite imagery with YOLO and spatial post-processing.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/Sarare-MiningStructureDetection" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
-    <!-- PROJECT 1 — Geospatial Analysis of Housing Data -->
-    <div class="project-card" data-category="ml geospatial analysis">
-      <img src="images/projects/Geospatial_Analysis_of_Housing_Data.png" alt="Geospatial Analysis of Housing Data">
+  <article class="catalog-card" data-category="geospatial governance">
+    <img src="images/projects/Geospatial_Terrain_Analysis_for_Detection.jpg" alt="Geospatial Terrain Analysis">
+    <div class="catalog-body">
+      <p class="catalog-kicker">GEOSPATIAL AI · GOVERNANCE &amp; POLICY</p>
+      <h3>Geospatial Analysis for Detecting Hidden Illegal Mining in Sararé</h3>
+      <p>Criteria-based geospatial model that prioritizes inspection areas using terrain, vegetation, hydrology and accessibility.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/Operational-Geospatial-Model-Sarare/tree/master" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
-      <div class="project-overlay">
-        <h3>Geospatial Analysis of Housing Data — Brasília (DF)</h3>
-
-        <p class="project-description">
-          Geospatial analysis of real estate prices in Brasília using property features, location, and points of interest.
-        </p>
-
-        <p class="project-tags">
-          Geospatial AI · Real Estate Analytics · OpenStreetMap
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/Geospatial_Analysis_of_Housing_data" target="_blank">GitHub</a>
-        </div>
+  <article class="catalog-card" data-category="fullstack governance">
+    <img src="images/projects/Analysis_of_the_Impacts_of_COVID_19.jpeg" alt="COVID-19 Impact Analysis">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA · GOVERNANCE &amp; POLICY</p>
+      <h3>Analysis of the Impacts of COVID-19</h3>
+      <p>Analysis of global COVID-19 data focusing on confirmed cases and deaths in countries with populations larger than Brazil.</p>
+      <div class="catalog-links">
+        <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/Analysis%20of%20the%20Impacts%20of%20COVID-19" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/CSSEGISandData/COVID-19" target="_blank" rel="noopener noreferrer">Dataset</a>
       </div>
     </div>
+  </article>
 
-    <!-- PROJECT 2 — COVID-19 IMPACT ANALYSIS USING R -->
-    <div class="project-card" data-category="msc analysis">
-      <img src="images/projects/Analysis_of_the_Impacts_of_COVID_19.jpeg" alt="COVID-19 Impact Analysis">
+  <article class="catalog-card" data-category="nlp">
+    <img src="images/projects/BBC_News_Classification.jpg" alt="BBC News Classification">
+    <div class="catalog-body">
+      <p class="catalog-kicker">NLP &amp; GENAI</p>
+      <h3>BBC News Classification</h3>
+      <p>Unsupervised learning with matrix factorization to identify and classify BBC news categories from text data.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/BBC%20News%20Classification" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
-      <div class="project-overlay">
-        <h3>Analysis of the Impacts of COVID-19</h3>
+  <article class="catalog-card" data-category="cv">
+    <img src="images/projects/Cancer_Detection.jpg" alt="Cancer Detection">
+    <div class="catalog-body">
+      <p class="catalog-kicker">COMPUTER VISION</p>
+      <h3>Metastatic Cancer Detection in Digital Pathology Images</h3>
+      <p>Binary classification of histopathological images to detect metastatic cancer in digital pathology patches.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/CNN%20Cancer%20Detection%20Project/CNN_Cancer_Detection_Project.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
-        <p class="project-description">
-          Analysis of global COVID-19 data focusing on confirmed cases and deaths,
-          applied to countries with populations larger than Brazil.
-        </p>
+  <article class="catalog-card" data-category="fullstack">
+    <img src="images/projects/Data_Scientist_Job_Market_UK.jpg" alt="UK Job Market">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA</p>
+      <h3>Data Scientist Job Market Analysis</h3>
+      <p>Exploratory analysis of data scientist job postings in the UK, covering salary variation, in-demand skills and remote work.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Data%20Scientist%20Job%20Market%20UK/Final_Project.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
-        <p class="project-tags">
-          Master's · Data Science · Statistics · R Language
-        </p>
+  <article class="catalog-card" data-category="fullstack governance">
+    <img src="images/projects/ENEM_2022_Project.jpg" alt="ENEM 2022">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA · GOVERNANCE &amp; POLICY</p>
+      <h3>Predictive Analysis of ENEM 2022</h3>
+      <p>Supervised learning on official INEP microdata to analyze and predict student performance in ENEM 2022.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/ENEM%202022%20-%20Project/ENEM_2022_Project.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
 
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/Analysis%20of%20the%20Impacts%20of%20COVID-19" target="_blank">GitHub</a>
-          <a href="https://github.com/CSSEGISandData/COVID-19" target="_blank">Dataset</a>
-        </div>
+  <article class="catalog-card" data-category="cv nlp">
+    <img src="images/projects/Monet-Style-GAN.jpg" alt="Monet Style GAN">
+    <div class="catalog-body">
+      <p class="catalog-kicker">COMPUTER VISION · NLP &amp; GENAI</p>
+      <h3>Monet-Style Image Generation with Generative Adversarial Networks</h3>
+      <p>GAN project generating images in the style of Claude Monet from paintings and photographs.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/GAN%20Project/GAN-Project.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="catalog-card" data-category="cv geospatial">
+    <img src="images/projects/Invasive_Species_Monitoring.jpg" alt="Invasive Species Monitoring">
+    <div class="catalog-body">
+      <p class="catalog-kicker">COMPUTER VISION</p>
+      <h3>Invasive Species Monitoring</h3>
+      <p>Image classification with computer vision and deep learning to identify invasive species in forest environments.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Invasive%20Species%20Monitoring/Invasive-%20Species-Monitoring-Project.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="catalog-card" data-category="nlp">
+    <img src="images/projects/NLP_Disaster_Tweets.jpeg" alt="NLP Disaster Tweets">
+    <div class="catalog-body">
+      <p class="catalog-kicker">NLP &amp; GENAI</p>
+      <h3>Disaster Tweet Classification</h3>
+      <p>NLP classification of tweets to identify whether the content relates to real-world disasters.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/NLP%20Disaster%20Tweets%20Kaggle%20Mini-Project/NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="catalog-card" data-category="fullstack governance geospatial">
+    <img src="images/projects/NYPD_Shotting_Incidents.jpg" alt="NYC Shooting Incidents">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA · GOVERNANCE &amp; POLICY</p>
+      <h3>New York City Shooting Incident Analysis</h3>
+      <p>Exploratory and spatial analysis of historical NYPD shooting incident records.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/NYPD%20Shotting%20Incidents%20Project" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="catalog-card" data-category="fullstack">
+    <img src="images/projects/Single_Cell_Perturbations.jpeg" alt="Single-Cell Perturbations">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA</p>
+      <h3>Single-Cell Perturbation Analysis</h3>
+      <p>Unsupervised learning and matrix factorization on cellular responses to drug perturbations in single-cell data.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Open%20Problems%20Single%20Cell%20Perturbation%20-%20Project/OPEN%20PROBLEMS%20SINGLE%20CELL%20PERTURBATIONS%20_MSDS.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="catalog-card" data-category="fullstack">
+    <img src="images/projects/Energy_Market_Analysis_Data.jpeg" alt="Energy Market Analysis Data">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA</p>
+      <h3>Global Renewable Energy Market Analysis and Projections to 2030</h3>
+      <p>Analytical study of the global renewable energy market using UN data, clustering and scenario projections.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/Freelancer_Projects/blob/main/Energy%20Market%20Data%20Analysis/energy-market-data-analysis_version2.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="catalog-card" data-category="cv">
+    <img src="images/projects/Enhancing_Convolutional_Neural_Network_Performance.png" alt="CNN Optimization with CIFAR-100">
+    <div class="catalog-body">
+      <p class="catalog-kicker">COMPUTER VISION</p>
+      <h3>Convolutional Neural Network Optimization on CIFAR-100</h3>
+      <p>CNN optimization for CIFAR-100 image classification using architectural tuning and Snapshot Ensembles.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/Freelancer_Projects/blob/main/ML%20Model%20Optimization/FINAL_PROJECT23_V1.ipynb" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div>
+  </article>
+
+  <article class="catalog-card" data-category="fullstack nlp">
+    <img src="images/projects/Airline_Reviews_Analysis.jpg" alt="Airline Reviews">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA · NLP &amp; GENAI</p>
+      <h3>Customer Satisfaction Analysis at British Airways</h3>
+      <p>Clustering and logistic regression on airline customer reviews to identify satisfaction patterns.</p>
+      <div class="catalog-links">
+        <a href="https://github.com/willianpina/British_Airlines/tree/master" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/willianpina/Forage_Projects/blob/main/BRITISH%20AIRWAYS/reviews.ipynb" target="_blank" rel="noopener noreferrer">Reviews Data Analysis</a>
       </div>
     </div>
+  </article>
 
-    <!-- PROJECT 2 — BBC NEWS CLASSIFICATION -->
-    <div class="project-card" data-category="msc ml nlp">
-      <img src="images/projects/BBC_News_Classification.jpg" alt="BBC News Classification">
-
-      <div class="project-overlay">
-        <h3>BBC News Classification</h3>
-
-        <p class="project-description">
-          Academic project exploring unsupervised learning techniques, with emphasis on matrix factorization,
-          to automatically identify and classify BBC news categories from text data.
-        </p>
-
-        <p class="project-tags">
-          Unsupervised Learning · Matrix Factorization · NLP
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/BBC%20News%20Classification" target="_blank">GitHub</a>
-        </div>
+  <article class="catalog-card" data-category="nlp fullstack">
+    <img src="images/projects/PDF_Summarizer.jpg" alt="PDF Summarizer">
+    <div class="catalog-body">
+      <p class="catalog-kicker">NLP &amp; GENAI · FULL-STACK &amp; DATA</p>
+      <h3>PDF Summarizer with Text-to-Speech Conversion</h3>
+      <p>Streamlit application that summarizes uploaded PDFs and converts the summaries into audio.</p>
+      <div class="catalog-links">
+        <a href="https://github.com/willianpina/summarize_large_pdf" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://huggingface.co/spaces/willianpina/summarizer_pdf" target="_blank" rel="noopener noreferrer">App</a>
       </div>
     </div>
+  </article>
 
-    <!-- PROJECT 3 — CANCER DETECTION -->
-    <div class="project-card" data-category="msc cv ml">
-      <img src="images/projects/Cancer_Detection.jpg" alt="Cancer Detection">
-
-      <div class="project-overlay">
-        <h3>Metastatic Cancer Detection in Digital Pathology Images</h3>
-
-        <p class="project-description">
-          Binary classification of histopathological images to detect metastatic cancer
-          in digital pathology patches.
-        </p>
-
-        <p class="project-tags">
-          Computer Vision · TensorFlow · Medical Imaging
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/CNN%20Cancer%20Detection%20Project/CNN_Cancer_Detection_Project.ipynb" target="_blank">GitHub</a>
-        </div>
-      </div>
+  <article class="catalog-card" data-category="fullstack">
+    <img src="images/projects/Fintech_Case_Study.jpg" alt="Fintech Case Study">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA</p>
+      <h3>Cloud Data Analytics for Fintech with BigQuery and SQL</h3>
+      <p>Cloud analytics case study using BigQuery and SQL to analyze loan data, regional distribution and credit trends.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/cloud-data-analytics-fintech/tree/master" target="_blank" rel="noopener noreferrer">GitHub</a></div>
     </div>
+  </article>
 
-    <!-- PROJECT 4 — JOB MARKET ANALYSIS -->
-    <div class="project-card" data-category="analysis msc">
-      <img src="images/projects/Data_Scientist_Job_Market_UK.jpg" alt="UK Job Market">
-
-      <div class="project-overlay">
-        <h3>Data Scientist Job Market Analysis</h3>
-
-        <p class="project-description">
-          Exploratory analysis of data scientist job postings in the UK,
-          investigating salary variation, in-demand skills, and the relationship
-          between company ratings, remote work, and compensation.
-        </p>
-
-        <p class="project-tags">
-          Data Analysis · Data Visualization · Job Market Analytics
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Data%20Scientist%20Job%20Market%20UK/Final_Project.ipynb" target="_blank">GitHub</a>
-        </div>
-      </div>
+  <article class="catalog-card" data-category="fullstack geospatial">
+    <img src="images/projects/spacex_launch_prediction.jpg" alt="SpaceX Launch Landing Prediction">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA</p>
+      <h3>SpaceX Launch Landing Prediction</h3>
+      <p>Analysis of Falcon 9 launch data to identify patterns in booster landing success, with dashboards and machine learning.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/SpaceX-Launch-Landing-Prediction-Analysis" target="_blank" rel="noopener noreferrer">GitHub</a></div>
     </div>
+  </article>
 
-    <!-- PROJECT 5 — ENEM 2022 -->
-    <div class="project-card" data-category="msc ml analysis">
-      <img src="images/projects/ENEM_2022_Project.jpg" alt="ENEM 2022">
-
-      <div class="project-overlay">
-        <h3>Predictive Analysis of ENEM 2022</h3>
-
-        <p class="project-description">
-          Application of supervised learning techniques to analyze and predict student performance
-          in ENEM 2022, considering demographic, social, and educational factors based on official INEP microdata.
-        </p>
-
-        <p class="project-tags">
-          Supervised Learning · Data Science
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/ENEM%202022%20-%20Project/ENEM_2022_Project.ipynb" target="_blank">GitHub</a>
-        </div>
-      </div>
+  <article class="catalog-card" data-category="fullstack nlp">
+    <img src="images/projects/skytrax_project.jpg" alt="SkyTrax Analytics">
+    <div class="catalog-body">
+      <p class="catalog-kicker">FULL-STACK &amp; DATA · NLP &amp; GENAI</p>
+      <h3>SkyTrax Analytics</h3>
+      <p>Aviation analytics project integrating passenger reviews and airline data into dashboards and machine learning insights.</p>
+      <div class="catalog-links"><a href="https://github.com/willianpina/SkyTrax_Project" target="_blank" rel="noopener noreferrer">GitHub</a></div>
     </div>
-
-    <!-- PROJECT 6 — MONET-STYLE GAN -->
-    <div class="project-card" data-category="cv genai ml msc">
-      <img src="images/projects/Monet-Style-GAN.jpg" alt="Monet Style GAN">
-
-      <div class="project-overlay">
-        <h3>Monet-Style Image Generation with Generative Adversarial Networks</h3>
-
-        <p class="project-description">
-          Deep learning project using Generative Adversarial Networks (GANs) to generate images
-          in the style of the artist Claude Monet from paintings and general photographs.
-        </p>
-
-        <p class="project-tags">
-          Deep Learning · Computer Vision · TensorFlow
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/GAN%20Project/GAN-Project.ipynb" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 7 — INVASIVE SPECIES MONITORING -->
-    <div class="project-card" data-category="cv ml msc">
-      <img src="images/projects/Invasive_Species_Monitoring.jpg" alt="Invasive Species Monitoring">
-
-      <div class="project-overlay">
-        <h3>Invasive Species Monitoring</h3>
-
-        <p class="project-description">
-          Image classification project applying computer vision and deep learning techniques
-          to identify invasive species in forest environments, supporting large-scale environmental monitoring.
-        </p>
-
-        <p class="project-tags">
-          CNN · Computer Vision · TensorFlow
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Invasive%20Species%20Monitoring/Invasive-%20Species-Monitoring-Project.ipynb" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 8 — NLP DISASTER TWEETS -->
-    <div class="project-card" data-category="nlp ml msc">
-      <img src="images/projects/NLP_Disaster_Tweets.jpeg" alt="NLP Disaster Tweets">
-
-      <div class="project-overlay">
-        <h3>Disaster Tweet Classification</h3>
-
-        <p class="project-description">
-          Natural Language Processing (NLP) project focused on automatically classifying tweets,
-          identifying whether the content is related to real-world disasters based on semantic context.
-        </p>
-
-        <p class="project-tags">
-          Text Classification · Machine Learning · TensorFlow
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/NLP%20Disaster%20Tweets%20Kaggle%20Mini-Project/NLP_Disaster_Tweets_Kaggle_Mini_Project.ipynb" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 9 — NYC SHOOTING INCIDENTS -->
-    <div class="project-card" data-category="analysis msc">
-      <img src="images/projects/NYPD_Shotting_Incidents.jpg" alt="NYC Shooting Incidents">
-
-      <div class="project-overlay">
-        <h3>New York City Shooting Incident Analysis</h3>
-
-        <p class="project-description">
-          Academic project involving exploratory and spatial analysis of historical shooting incident data in New York City,
-          using official NYPD records to identify temporal, geographic, and demographic patterns of gun violence.
-        </p>
-
-        <p class="project-tags">
-          Data Analysis · Data Visualization · R Language
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/tree/main/NYPD%20Shotting%20Incidents%20Project" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 10 — SINGLE-CELL PERTURBATIONS -->
-    <div class="project-card" data-category="analysis ml msc">
-      <img src="images/projects/Single_Cell_Perturbations.jpeg" alt="Single-Cell Perturbations">
-
-      <div class="project-overlay">
-        <h3>Single-Cell Perturbation Analysis</h3>
-
-        <p class="project-description">
-          Academic project applying unsupervised learning techniques, with emphasis on matrix factorization,
-          to analyze cellular responses to drug perturbations in single-cell data, integrating data science and biotechnology.
-        </p>
-
-        <p class="project-tags">
-          Unsupervised Learning · Bioinformatics · K-Means
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/MSDS_Colorado_Boulder/blob/main/Open%20Problems%20Single%20Cell%20Perturbation%20-%20Project/OPEN%20PROBLEMS%20SINGLE%20CELL%20PERTURBATIONS%20_MSDS.ipynb" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-         <!-- PROJECT 11 — Energy Market Analysis Data -->
-    <div class="project-card" data-category="analysis ml">
-      <img src="images/projects/Energy_Market_Analysis_Data.jpeg" alt="Energy Market Analysis Data">
-
-      <div class="project-overlay">
-        <h3>Global Renewable Energy Market Analysis and Projections to 2030</h3>
-
-        <p class="project-description">
-          Analytical study of the global renewable energy market using UN data to identify wind and solar trends,
-          cluster countries, and project future scenarios.
-        </p>
-
-        <p class="project-tags">
-          Time Series · Sustainability · Data Science
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/Freelancer_Projects/blob/main/Energy%20Market%20Data%20Analysis/energy-market-data-analysis_version2.ipynb" target="_blank">
-            GitHub
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 12 — CNN Improvement Project with CIFAR-100 -->
-    <div class="project-card" data-category="cv ml">
-      <img src="images/projects/Enhancing_Convolutional_Neural_Network_Performance.png" alt="CNN Optimization with CIFAR-100">
-
-      <div class="project-overlay">
-        <h3>Convolutional Neural Network Optimization on CIFAR-100</h3>
-
-        <p class="project-description">
-          Machine learning optimization project improving a CNN for CIFAR-100 image classification using architectural
-          tuning and Snapshot Ensembles.
-        </p>
-
-        <p class="project-tags">
-          Deep Learning · Computer Vision · Model Optimization
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/Freelancer_Projects/blob/main/ML%20Model%20Optimization/FINAL_PROJECT23_V1.ipynb" target="_blank">
-            GitHub
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 13 — Geospatial Terrain Analysis for Detection -->
-    <div class="project-card" data-category="ml geospatial">
-      <img src="images/projects/Geospatial_Terrain_Analysis_for_Detection.jpg" alt="Geospatial Terrain Analysis">
-
-      <div class="project-overlay">
-        <h3>Geospatial Analysis for Detecting Hidden Illegal Mining in Sararé</h3>
-
-        <p class="project-description">
-          Application of geospatial techniques and satellite imagery to identify areas with a high probability
-          of hidden illegal mining machinery, supporting operational and environmental actions in the Sararé Indigenous Territory.
-        </p>
-
-        <p class="project-tags">
-          Geospatial AI · Remote Sensing · Satellite Imagery
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/Operational-Geospatial-Model-Sarare/tree/master" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 15 — Sararé Mining Structure Detection -->
-    <div class="project-card" data-category="cv ml geospatial">
-      <img src="images/projects/Sarare_Mining_Structure_Detection.jpg" alt="Sararé Mining Structure Detection">
-
-      <div class="project-overlay">
-        <h3>Illegal Mining Structure Detection in the Sararé Indigenous Territory</h3>
-
-        <p class="project-description">
-          Geospatial AI project for detecting illegal mining structures and machinery using satellite imagery and YOLO.
-        </p>
-
-        <p class="project-tags">
-          Geospatial AI · Computer Vision · Environmental Monitoring
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/Sarare-MiningStructureDetection" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 16 — Airline Reviews Analysis & Customer Satisfaction -->
-    <div class="project-card" data-category="analysis ml">
-      <img src="images/projects/Airline_Reviews_Analysis.jpg" alt="Airline Reviews">
-
-      <div class="project-overlay">
-        <h3>Customer Satisfaction Analysis at British Airways</h3>
-
-        <p class="project-description">
-          Analysis of airline customer reviews using clustering and logistic regression
-          to identify satisfaction patterns and key factors influencing customer recommendations at British Airways.
-        </p>
-
-        <p class="project-tags">
-          Data Science · Machine Learning · Customer Satisfaction Analysis
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/British_Airlines/tree/master" target="_blank">GitHub</a>
-          <a href="https://github.com/willianpina/Forage_Projects/blob/main/BRITISH%20AIRWAYS/reviews.ipynb" target="_blank">Reviews Data Analysis</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 17 — PDF SUMMARIZER -->
-    <div class="project-card" data-category="nlp genai">
-      <img src="images/projects/PDF_Summarizer.jpg" alt="PDF Summarizer">
-
-      <div class="project-overlay">
-        <h3>PDF Summarizer with Text-to-Speech Conversion</h3>
-
-        <p class="project-description">
-          Streamlit application that allows users to upload PDF files,
-          automatically generates content summaries, and converts the summaries into audio,
-          making it easier to consume long documents.
-        </p>
-
-        <p class="project-tags">
-          NLP · Streamlit · Text-to-Speech
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/summarize_large_pdf" target="_blank">GitHub</a>
-          <a href="https://huggingface.co/spaces/willianpina/summarizer_pdf" target="_blank">App</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 18 — Fintech Case Study -->
-    <div class="project-card" data-category="analysis">
-      <img src="images/projects/Fintech_Case_Study.jpg" alt="Fintech Case Study">
-
-      <div class="project-overlay">
-        <h3>Cloud Data Analytics for Fintech with BigQuery and SQL</h3>
-
-        <p class="project-description">
-          Cloud Data Analytics case study using BigQuery and advanced SQL to analyze loan data, regional distribution,
-          and credit trends, supporting financial decision-making in a fintech.
-        </p>
-
-        <p class="project-tags">
-          Cloud Analytics · BigQuery · SQL · Data Analysis
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/cloud-data-analytics-fintech/tree/master" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 19 — SpaceX Landing Prediction -->
-    <div class="project-card" data-category="ml analysis">
-      <img src="images/projects/spacex_launch_prediction.jpg" alt="SpaceX Launch Landing Prediction">
-
-      <div class="project-overlay">
-        <h3>SpaceX Launch Landing Prediction</h3>
-
-        <p class="project-description">
-          Analysis of Falcon 9 launch data to identify patterns in booster landing success using data science,
-          dashboards, and machine learning.
-        </p>
-
-        <p class="project-tags">
-          Machine Learning · Data Science · Plotly Dash
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/SpaceX-Launch-Landing-Prediction-Analysis" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 20 — SkyTrax Analytics -->
-    <div class="project-card" data-category="analysis ml nlp">
-      <img src="images/projects/skytrax_project.jpg" alt="SkyTrax Analytics">
-
-      <div class="project-overlay">
-        <h3>SkyTrax Analytics</h3>
-
-        <p class="project-description">
-          Aviation analytics project integrating passenger reviews and airline data into dashboards and machine learning insights.
-        </p>
-
-        <p class="project-tags">
-          Data Analytics · NLP · Machine Learning
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/willianpina/SkyTrax_Project" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-
-
-
-
-
-  </div>
+  </article>
+</div>
+    </section>
+
+    <section id="stack" class="section">
+      <p class="section-index">03 / TECHNICAL FLUENCY</p>
+<h2>Technical fluency as an executive advantage</h2>
+<p class="section-lead">
+  Technical fluency supports architectural oversight, technical challenge and grounded governance.
+  The matrix below groups working domains. It is a capability map, without subjective proficiency scores.
+</p>
+
+<div class="stack-grid">
+  <article class="stack-col">
+    <p class="stack-kicker">DOMAIN 01</p>
+    <h3>AI &amp; Machine Learning</h3>
+    <ul>
+      <li>Python for analysis and modelling</li>
+      <li>Supervised and unsupervised learning</li>
+      <li>Deep learning and computer vision</li>
+      <li>YOLO and TensorFlow pipelines</li>
+      <li>NLP and generative AI applications</li>
+    </ul>
+  </article>
+  <article class="stack-col">
+    <p class="stack-kicker">DOMAIN 02</p>
+    <h3>Geospatial &amp; Remote Sensing</h3>
+    <ul>
+      <li>GeoPandas, Shapely and spatial indexing</li>
+      <li>Remote sensing and satellite imagery</li>
+      <li>GIS tools and territorial layers</li>
+      <li>OpenStreetMap points of interest</li>
+      <li>CAR, MapBiomas Alerta and public geospatial bases</li>
+    </ul>
+  </article>
+  <article class="stack-col">
+    <p class="stack-kicker">DOMAIN 03</p>
+    <h3>Data, Governance &amp; Decision Support</h3>
+    <ul>
+      <li>SQL and analytical querying</li>
+      <li>R for statistics and exploration</li>
+      <li>Analytical standards and information quality</li>
+      <li>Access control and source traceability</li>
+      <li>Dashboards, indicators and decision products</li>
+    </ul>
+  </article>
+  <article class="stack-col">
+    <p class="stack-kicker">DOMAIN 04</p>
+    <h3>Systems &amp; Cloud</h3>
+    <ul>
+      <li>FastAPI services and documented APIs</li>
+      <li>React interfaces for analytical products</li>
+      <li>PostgreSQL and DuckDB data stores</li>
+      <li>Docker for reproducible environments</li>
+      <li>BigQuery and cloud analytics</li>
+    </ul>
+  </article>
+</div>
+    </section>
+
+    <section id="journey" class="section">
+      <p class="section-index">04 / TRAJECTORY &amp; CREDENTIALS</p>
+<h2>Trajectory and credentials</h2>
+<p class="section-lead">
+  Leadership, planning and strategic intelligence across more than two decades, followed by applied
+  Data, AI and Geospatial Intelligence leadership. Academic credentials document the recent technical training.
+</p>
+
+<div class="timeline">
+  <article class="timeline-item">
+    <h3>Operations Support Coordinator — Data, AI &amp; Geospatial Intelligence</h3>
+    <p>CENSIPAM — Operations and Management Centre of the Amazon Protection System. Leads a multidisciplinary team of 6–10 professionals across the Legal Amazon.</p>
+    <span class="timeline-date">Mar 2025 – Present</span>
+  </article>
+  <article class="timeline-item">
+    <h3>Head of Intelligence Subsection</h3>
+    <p>Brazilian Army. Led analytical teams and advised commanders on risk, planning and strategic intelligence.</p>
+    <span class="timeline-date">2017 – 2024</span>
+  </article>
+  <article class="timeline-item">
+    <h3>Leadership, Operations &amp; Planning</h3>
+    <p>Brazilian Army. Officer assignments in leadership, operations and planning.</p>
+    <span class="timeline-date">2002 – 2016</span>
+  </article>
 </div>
 
-<!-- ================= FILTER SCRIPT ================= -->
-<script>
-  const filterButtons = document.querySelectorAll(".projects-filters button");
-  const projectCards = document.querySelectorAll(".project-card");
+<p class="subsection-label mono">ACADEMIC CREDENTIALS</p>
+<div class="cred-grid">
+  <article class="cred-card">
+    <h3>MSc in Data Science</h3>
+    <p>University of Colorado Boulder · 2023–2025 · GPA 3.98</p>
+  </article>
+  <article class="cred-card">
+    <h3>Postgraduate Degree in Artificial Intelligence</h3>
+    <p>Mackenzie Presbyterian University · 2021–2022</p>
+  </article>
+  <article class="cred-card">
+    <h3>Bachelor in Military Sciences</h3>
+    <p>Brazilian Military Academy (AMAN) · 1999–2002</p>
+  </article>
+  <article class="cred-card">
+    <h3>Postgraduate Specialization in Data Science</h3>
+    <p>University of Colorado Boulder · 2023–2024</p>
+  </article>
+</div>
 
-  filterButtons.forEach(button => {
-    button.addEventListener("click", () => {
-      filterButtons.forEach(btn => btn.classList.remove("active"));
-      button.classList.add("active");
+<p class="subsection-label mono">SELECTED TRAINING</p>
+<ul class="cert-list">
+  <li>IBM Data Science Professional Certificate — 2026</li>
+  <li>AWS Cloud Support Associate — 2026</li>
+  <li>Google Cloud Data Analytics — 2026</li>
+  <li>Fundamentals of GIS, National Geospatial Intelligence College — 2025</li>
+  <li>Google Data Analytics — 2024</li>
+  <li>Google Advanced Data Analytics — 2024</li>
+  <li>Google Business Intelligence — 2024</li>
+  <li>Google Project Management — 2024</li>
+  <li>AWS Academy Cloud Foundations — 2024</li>
+  <li>AWS Academy Cloud Architecting — 2024</li>
+  <li>Google Cybersecurity — 2024</li>
+  <li>Google Prompt Essentials — 2024</li>
+</ul>
+    </section>
+  </main>
 
-      const filter = button.dataset.filter;
+  <footer id="contact" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="brand">WILLIAN PINA</p>
+        <p class="availability">Open to leadership roles in Data & AI, in Brazil and internationally.</p>
+      </div>
 
-      projectCards.forEach(card => {
-        const categories = card.dataset.category;
+      <div class="footer-icons">
+        <a href="https://www.linkedin.com/in/willianbotelho/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.13V23h-4v-6.6c0-1.57-.03-3.6-2.19-3.6-2.2 0-2.53 1.71-2.53 3.48V23h-4V8.5z"/></svg>
+        </a>
+        <a href="https://github.com/willianpina" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.8 1.08.8 2.18 0 1.57-.01 2.84-.01 3.23 0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.kaggle.com/willianpina" target="_blank" rel="noopener noreferrer" aria-label="Kaggle">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.83 21.21c-.36.28-.87.16-1.12-.22l-4.7-6.86-1.5 1.45v5.12c0 .5-.4.9-.9.9H8.4c-.5 0-.9-.4-.9-.9V2.8c0-.5.4-.9.9-.9h2.21c.5 0 .9.4.9.9v9.3l5.18-5.4c.3-.32.8-.34 1.13-.05l1.5 1.35c.34.3.36.82.05 1.15l-4.2 4.3 5.05 7.2c.27.39.16.93-.24 1.16z"/></svg>
+        </a>
+        <a href="https://github.com/willianpina/portifolio-pages" target="_blank" rel="noopener noreferrer" aria-label="Portfolio repository">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 3.5A1.5 1.5 0 0 1 5.5 2H18a2 2 0 0 1 2 2v16.5a.5.5 0 0 1-.8.4L16 18.5l-3.2 2.4a.5.5 0 0 1-.6 0L9 18.5l-3.2 2.4A.5.5 0 0 1 5 20.5V5A1.5 1.5 0 0 1 4 3.5zM7 6v2h10V6H7zm0 4v2h10v-2H7zm0 4v2h7v-2H7z"/></svg>
+        </a>
+      </div>
 
-        if (filter === "all" || categories.includes(filter)) {
-          card.style.display = "block";
-        } else {
-          card.style.display = "none";
-        }
-      });
-    });
-  });
-</script>
-</section>
+      <div class="footer-copy">
+        <p>© 2026 · Willian Pina</p>
+      </div>
+    </div>
+  </footer>
 
-<footer>
-  <p>© 2026 · Developed by <strong>Willian Pina</strong></p>
-</footer>
-
-
+  <script src="static/app.js"></script>
 </body>
 </html>

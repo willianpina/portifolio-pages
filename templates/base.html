@@ -1,15 +1,33 @@
 <!DOCTYPE html>
-<html lang="{{ lang }}">
+<html lang="{{ lang }}" data-theme="light">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="{{ meta_description }}">
 
-  <!-- Open Graph / LinkedIn (PRIMEIRO) -->
+  <!-- Theme FOUC guard: must run before CSS -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <!-- Open Graph / LinkedIn -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Willian Pina — Data & AI Leadership Portfolio" />
-  <meta property="og:description" content="Data & AI leadership portfolio: AI strategy, analytics governance, decision intelligence and geospatial AI for public-sector decision-making." />
-  <meta property="og:url" content="https://willianpina.github.io/portfolio-pages/index.html" />
-  <meta property="og:image" content="https://willianpina.github.io/portfolio-pages/images/og-cover.png" />
-  <meta property="og:image:secure_url" content="https://willianpina.github.io/portfolio-pages/images/og-cover.png" />
+  <meta property="og:description" content="Data & AI leadership portfolio: AI strategy, analytics governance, decision intelligence and geospatial AI for complex operational environments." />
+  <meta property="og:url" content="https://willianpina.github.io/portifolio-pages/{{ self_href }}" />
+  <meta property="og:image" content="https://willianpina.github.io/portifolio-pages/images/og-cover.png" />
+  <meta property="og:image:secure_url" content="https://willianpina.github.io/portifolio-pages/images/og-cover.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -17,83 +35,121 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Willian Pina — Data & AI Leadership Portfolio" />
-  <meta name="twitter:description" content="AI strategy, analytics governance, decision intelligence and geospatial AI for public-sector decision-making." />
-  <meta name="twitter:image" content="https://willianpina.github.io/portfolio-pages/images/og-cover.png" />
+  <meta name="twitter:description" content="AI strategy, analytics governance, decision intelligence and geospatial AI for complex operational environments." />
+  <meta name="twitter:image" content="https://willianpina.github.io/portifolio-pages/images/og-cover.png" />
 
-  <!-- SEO -->
   <title>{{ page_title }}</title>
 
-  <!-- CSS (SEMPRE DEPOIS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/style.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main">{{ skip_to_content }}</a>
 
-<header class="header">
-  <div class="header-right">
-    <nav class="lang-switch">
-      <a href="index.html">ENGLISH</a>
-      <span>|</span>
-      <a href="index_pt.html">PORTUGUÊS</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="{{ self_href }}">{{ brand }}</a>
 
-<section class="hero">
-  <div class="hero-image"></div>
-  <div class="hero-overlay"></div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+        {{ menu_label }}
+      </button>
 
-  <div class="hero-content">
-    <div class="hero-text">
-      <span class="hero-accent"></span>
+      <nav class="site-nav" id="site-nav" aria-label="{{ nav_label }}" data-site-nav>
+        <a href="#leadership">{{ nav_leadership }}</a>
+        <a href="#projects">{{ nav_projects }}</a>
+        <a href="#stack">{{ nav_stack }}</a>
+        <a href="#journey">{{ nav_journey }}</a>
+        <a href="#contact">{{ nav_contact }}</a>
+      </nav>
 
-      <h1 class="hero-title">
-        <span class="hero-intro">{{ hero_intro }}</span>
-        <span class="hero-name">Willian Pina</span>
-      </h1>
+      <div class="header-tools">
+        <nav class="lang-switch" aria-label="{{ lang_switch_label }}">
+          <a href="index.html"{% if is_en %} aria-current="page"{% endif %}>{{ lang_en_label }}</a>
+          <span aria-hidden="true">|</span>
+          <a href="index_pt.html"{% if is_pt %} aria-current="page"{% endif %}>{{ lang_pt_label }}</a>
+        </nav>
 
-      <p class="hero-subtitle">
-        {{ hero_subtitle }}
-      </p>
-
-     <div class="hero-links">
-       <a href="https://www.linkedin.com/in/willianbotelho" target="_blank">
-         <img src="icons/linkedin.svg" alt="LinkedIn">
-       </a>
-
-       <a href="https://github.com/willianpina" target="_blank">
-         <img src="icons/github.jpg" alt="GitHub">
-       </a>
-
-       <a href="mailto:willianpina@hotmail.com">
-         <img src="icons/email.svg" alt="Email">
-       </a>
-     </div>
-
+        <div class="theme-toggle" role="group" aria-label="{{ theme_label }}">
+          <button type="button" data-theme-set="light">{{ theme_light }}</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-theme-set="dark">{{ theme_dark }}</button>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<section id="about">
-  {{ sections["about"] | safe }}
-</section>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <p class="eyebrow">{{ hero_eyebrow }}</p>
+        <h1 id="hero-name">{{ hero_name }}</h1>
+        <p class="hero-thesis">{{ hero_thesis }}</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#projects">{{ cta_primary }}</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/willianbotelho/" target="_blank" rel="noopener noreferrer">{{ cta_secondary }}</a>
+        </div>
+      </div>
+      <figure class="hero-portrait">
+        <img src="images/hero.jpeg" alt="{{ portrait_alt }}" width="640" height="800">
+      </figure>
+    </section>
 
-<div class="section-divider"></div>
+    <section class="kpi-strip" aria-label="{{ nav_leadership }}">
+      {% for item in kpi %}
+      <div class="kpi-item">
+        <p class="kpi-value">{{ item.value }}</p>
+        <p class="kpi-label">{{ item.label }}</p>
+      </div>
+      {% endfor %}
+    </section>
 
-<section id="journey">
-  {{ sections["journey"] | safe }}
-</section>
+    <section id="leadership" class="section">
+      {{ sections["leadership"] | safe }}
+    </section>
 
-<div class="section-divider"></div>
+    <section id="projects" class="section">
+      {{ sections["projects"] | safe }}
+    </section>
 
-<section id="projects">
-  {{ sections["projects"] | safe }}
-</section>
+    <section id="stack" class="section">
+      {{ sections["stack"] | safe }}
+    </section>
 
-<footer>
-  {{ sections["footer"] | safe }}
-</footer>
+    <section id="journey" class="section">
+      {{ sections["journey"] | safe }}
+    </section>
+  </main>
 
+  <footer id="contact" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="brand">{{ brand }}</p>
+        <p class="availability">{{ availability }}</p>
+      </div>
 
+      <div class="footer-icons">
+        <a href="https://www.linkedin.com/in/willianbotelho/" target="_blank" rel="noopener noreferrer" aria-label="{{ icon_linkedin }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.13V23h-4v-6.6c0-1.57-.03-3.6-2.19-3.6-2.2 0-2.53 1.71-2.53 3.48V23h-4V8.5z"/></svg>
+        </a>
+        <a href="https://github.com/willianpina" target="_blank" rel="noopener noreferrer" aria-label="{{ icon_github }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.73 1.27 3.4.97.11-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.8 1.08.8 2.18 0 1.57-.01 2.84-.01 3.23 0 .31.21.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.kaggle.com/willianpina" target="_blank" rel="noopener noreferrer" aria-label="{{ icon_kaggle }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.83 21.21c-.36.28-.87.16-1.12-.22l-4.7-6.86-1.5 1.45v5.12c0 .5-.4.9-.9.9H8.4c-.5 0-.9-.4-.9-.9V2.8c0-.5.4-.9.9-.9h2.21c.5 0 .9.4.9.9v9.3l5.18-5.4c.3-.32.8-.34 1.13-.05l1.5 1.35c.34.3.36.82.05 1.15l-4.2 4.3 5.05 7.2c.27.39.16.93-.24 1.16z"/></svg>
+        </a>
+        <a href="https://github.com/willianpina/portifolio-pages" target="_blank" rel="noopener noreferrer" aria-label="{{ icon_repo }}">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 3.5A1.5 1.5 0 0 1 5.5 2H18a2 2 0 0 1 2 2v16.5a.5.5 0 0 1-.8.4L16 18.5l-3.2 2.4a.5.5 0 0 1-.6 0L9 18.5l-3.2 2.4A.5.5 0 0 1 5 20.5V5A1.5 1.5 0 0 1 4 3.5zM7 6v2h10V6H7zm0 4v2h10v-2H7zm0 4v2h7v-2H7z"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-copy">
+        {{ sections["footer"] | safe }}
+      </div>
+    </div>
+  </footer>
+
+  <script src="static/app.js"></script>
 </body>
 </html>
