@@ -92,7 +92,7 @@ sets the theme before CSS loads.
 | --- | --- | --- |
 | Hero | Typographic thesis, CTAs and framed portrait | [`templates/base.html`](templates/base.html) · [`build.py`](build.py) |
 | Objective signals | Four hairline indicators | [`build.py`](build.py) |
-| 01 / Leadership | Executive summary and four capability cards | [`content/en/leadership.md`](content/en/leadership.md) · [`content/pt/leadership.md`](content/pt/leadership.md) |
+| 01 / Leadership | Executive summary, four capability cards and the Vetor Inteligência Aplicada startup panel | [`content/en/leadership.md`](content/en/leadership.md) · [`content/pt/leadership.md`](content/pt/leadership.md) |
 | 02 / Projects | Three flagship dossiers and a filterable public catalog | [`content/en/projects.md`](content/en/projects.md) · [`content/pt/projects.md`](content/pt/projects.md) |
 | 03 / Technical fluency | Four-domain capability matrix, without percentage bars | [`content/en/stack.md`](content/en/stack.md) · [`content/pt/stack.md`](content/pt/stack.md) |
 | 04 / Trajectory | Timeline and academic credentials | [`content/en/journey.md`](content/en/journey.md) · [`content/pt/journey.md`](content/pt/journey.md) |

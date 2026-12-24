@@ -32,3 +32,44 @@
     <p>Lead teams of 6–10 at CENSIPAM, after eight years leading an intelligence subsection, and build shared practice through coordination and training.</p>
   </article>
 </div>
+
+<p class="subsection-label mono">STARTUP · APPLIED AI AND DATA ENGINEERING</p>
+<div class="dossier-list">
+  <article class="dossier" id="vetor-ia">
+    <div class="dossier-body">
+      <div class="dossier-head">
+        <span class="dossier-id">VIA</span>
+        <h3>Vetor Inteligência Aplicada</h3>
+        <span class="pill">Inova Simples · Brasília/DF</span>
+      </div>
+      <div class="dossier-fields">
+        <div>
+          <h4>Focus</h4>
+          <p>Applied AI and data engineering startup (Inova Simples, Brasília/DF) focused on auditable AI agents, interoperability on open standards and geospatial intelligence for critical systems and the public sector.</p>
+        </div>
+        <div class="dossier-field dossier-field--evidence">
+          <h4>Institutional site</h4>
+          <a class="evidence-link" href="https://vetor-ia.vercel.app" target="_blank" rel="noopener noreferrer">
+            <span class="evidence-meta">
+              <span class="evidence-source">Website</span>
+              <span class="evidence-external" aria-hidden="true">↗</span>
+            </span>
+            <span class="evidence-repo">vetor-ia.vercel.app</span>
+            <span class="evidence-cta">Open site</span>
+          </a>
+        </div>
+        <div class="dossier-field dossier-field--evidence">
+          <h4>Site source code</h4>
+          <a class="evidence-link" href="https://github.com/willianpina/vetor-ia" target="_blank" rel="noopener noreferrer">
+            <span class="evidence-meta">
+              <span class="evidence-source">GitHub</span>
+              <span class="evidence-external" aria-hidden="true">↗</span>
+            </span>
+            <span class="evidence-repo">willianpina/vetor-ia</span>
+            <span class="evidence-cta">Open repository</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </article>
+</div>
